@@ -1,0 +1,386 @@
+<!doctype html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Crafting na stołach - poradnik NekrLab</title>
+<meta name="description" content="Stoły craftingu NekrLab: zestawy, zasilanie, narzędzia, punkty za oddane rzeczy, schematy, ulepszenia i czas pracy.">
+<link rel="icon" type="image/png" href="img/ikona.png">
+<link rel="stylesheet" href="css/styl.css">
+</head>
+<body>
+<header class="gora">
+<div class="gora-in">
+<a class="logo" href="index.html" title="Poradnik NekrLab - start"><img src="img/logo_napis.png" alt="NekrLab" width="900" height="274"></a>
+<nav class="menu" aria-label="Działy poradnika">
+<a href="index.html">Start</a>
+<a href="panel.html">Panel gracza</a>
+<a href="jednostka.html">Jednostka i zadania</a>
+<a href="crafting.html" aria-current="page">Crafting</a>
+<a href="baza.html">Baza</a>
+<a href="pojazdy.html">Pojazdy</a>
+<a href="pvp.html">PvP / PvE</a>
+<a href="ustawki.html">Ustawki</a>
+<a href="swiat.html">Świat</a>
+<a href="pomoc.html">Pomoc</a>
+<a href="faq.html">FAQ</a>
+</nav>
+</div>
+</header>
+<main class="strona">
+<div class="naglowek">
+<p class="sciezka">Poradnik gracza</p>
+<h1>Crafting na stołach</h1>
+<p class="pod">Lepsza broń, amunicja wojskowa, optyka, stroje, kamizelki i pojazdy powstają tylko na stołach. Rzeczy z gry oddajesz do stołu za punkty, a punkty i schemat z zadań zamieniasz na gotową rzecz.</p>
+</div>
+
+<nav class="spis" aria-label="Na tej stronie"><b>Na tej stronie</b>
+<a href="#obieg">Jak to działa</a><a href="#stoly">Stoły</a><a href="#zestaw">Zestaw i stawianie</a><a href="#zasilanie">Prąd i gaz</a><a href="#punkty">Punkty za rzeczy</a><a href="#schematy">Schematy</a><a href="#narzedzia">Narzędzia</a><a href="#praca">Praca przy stole</a><a href="#okno">Okno stołu</a><a href="#ulepszenia">Ulepszenia</a><a href="#wraki">Palnik i wraki</a>
+</nav>
+
+<section class="karta" id="obieg">
+<h2>Jak to działa</h2>
+<div class="tresc">
+<figure class="rysunek">
+<svg class="svg-w" viewBox="0 0 1000 330" role="img" aria-labelledby="ob1-t">
+<title id="ob1-t">Obieg punktów stołu: rzeczy z gry, oddanie w stole, punkty stołu, przepis ze schematem, gotowa rzecz</title>
+<defs><marker id="ob1-g" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#9bb6dd"/></marker></defs>
+<g font-family="Segoe UI, system-ui, sans-serif">
+<rect x="20" y="104" width="168" height="124" fill="#25262a" stroke="#4d4f54"/>
+<rect x="20" y="104" width="168" height="34" fill="#242528" stroke="#4d4f54"/>
+<text x="32" y="127" fill="#f7f7fa" font-size="15" font-weight="600">1. Rzeczy z gry</text>
+<text x="32" y="162" fill="#e0e3e6" font-size="13">blacha, rury, broń,</text>
+<text x="32" y="182" fill="#e0e3e6" font-size="13">ubrania, radia, race,</text>
+<text x="32" y="202" fill="#e0e3e6" font-size="13">deski, kłody…</text>
+
+<rect x="218" y="104" width="168" height="124" fill="#25262a" stroke="#4d4f54"/>
+<rect x="218" y="104" width="168" height="34" fill="#242528" stroke="#4d4f54"/>
+<text x="230" y="127" fill="#f7f7fa" font-size="15" font-weight="600">2. Schowek stołu</text>
+<text x="230" y="162" fill="#e0e3e6" font-size="13">włóż rzeczy do schowka</text>
+<text x="230" y="182" fill="#e0e3e6" font-size="13">i kliknij „Oddaj</text>
+<text x="230" y="202" fill="#e0e3e6" font-size="13">na punkty”</text>
+
+<rect x="416" y="104" width="168" height="124" fill="#25262a" stroke="#4a6ea1"/>
+<rect x="416" y="104" width="168" height="34" fill="#242528" stroke="#4a6ea1"/>
+<text x="428" y="127" fill="#f7f7fa" font-size="15" font-weight="600">3. Punkty stołu</text>
+<text x="428" y="162" fill="#e0e3e6" font-size="13">złom, mechanika,</text>
+<text x="428" y="182" fill="#e0e3e6" font-size="13">elektronika, proch,</text>
+<text x="428" y="202" fill="#e0e3e6" font-size="13">tkanina, drewno</text>
+
+<rect x="614" y="104" width="168" height="124" fill="#25262a" stroke="#4d4f54"/>
+<rect x="614" y="104" width="168" height="34" fill="#242528" stroke="#4d4f54"/>
+<text x="626" y="127" fill="#f7f7fa" font-size="15" font-weight="600">4. Przepis</text>
+<text x="626" y="162" fill="#e0e3e6" font-size="13">punkty + schemat</text>
+<text x="626" y="182" fill="#e0e3e6" font-size="13">+ narzędzia przy sobie</text>
+<text x="626" y="202" fill="#e0e3e6" font-size="13">+ czas pracy</text>
+
+<rect x="812" y="104" width="168" height="124" fill="#25262a" stroke="#4d4f54"/>
+<rect x="812" y="104" width="168" height="34" fill="#242528" stroke="#4d4f54"/>
+<text x="824" y="127" fill="#f7f7fa" font-size="15" font-weight="600">5. Gotowa rzecz</text>
+<text x="824" y="162" fill="#e0e3e6" font-size="13">leży na blacie stołu</text>
+<text x="824" y="182" fill="#e0e3e6" font-size="13">(pojazd na ziemi</text>
+<text x="824" y="202" fill="#e0e3e6" font-size="13">obok stołu)</text>
+
+<line x1="190" y1="166" x2="214" y2="166" stroke="#9bb6dd" stroke-width="2" marker-end="url(#ob1-g)"/>
+<line x1="388" y1="166" x2="412" y2="166" stroke="#9bb6dd" stroke-width="2" marker-end="url(#ob1-g)"/>
+<line x1="586" y1="166" x2="610" y2="166" stroke="#9bb6dd" stroke-width="2" marker-end="url(#ob1-g)"/>
+<line x1="784" y1="166" x2="808" y2="166" stroke="#9bb6dd" stroke-width="2" marker-end="url(#ob1-g)"/>
+
+<rect x="598" y="12" width="200" height="54" fill="#303236" stroke="#4a6ea1"/>
+<text x="698" y="35" fill="#f7f7fa" font-size="14" font-weight="600" text-anchor="middle">Schemat</text>
+<text x="698" y="55" fill="#e0e3e6" font-size="13" text-anchor="middle">ze skrzyni za zadanie</text>
+<line x1="698" y1="68" x2="698" y2="100" stroke="#9bb6dd" stroke-width="2" marker-end="url(#ob1-g)"/>
+
+<rect x="598" y="262" width="200" height="54" fill="#303236" stroke="#4d4f54"/>
+<text x="698" y="285" fill="#f7f7fa" font-size="14" font-weight="600" text-anchor="middle">Zasilanie</text>
+<text x="698" y="305" fill="#e0e3e6" font-size="13" text-anchor="middle">prąd zawsze, gaz do cięższych</text>
+<line x1="698" y1="260" x2="698" y2="232" stroke="#9bb6dd" stroke-width="2" marker-end="url(#ob1-g)"/>
+
+<rect x="180" y="262" width="244" height="54" fill="#303236" stroke="#4d4f54" stroke-dasharray="5 4"/>
+<text x="302" y="285" fill="#e0e3e6" font-size="13" text-anchor="middle">rzecz innego stołu zostaje</text>
+<text x="302" y="305" fill="#e0e3e6" font-size="13" text-anchor="middle">w schowku - komunikat powie gdzie</text>
+<line x1="302" y1="260" x2="302" y2="232" stroke="#8f9199" stroke-width="1.5" stroke-dasharray="4 4"/>
+</g>
+</svg>
+<svg class="svg-n" viewBox="0 0 360 830" role="img" aria-labelledby="ob2-t">
+<title id="ob2-t">Obieg punktów stołu: rzeczy z gry, oddanie w stole, punkty stołu, przepis ze schematem, gotowa rzecz</title>
+<defs><marker id="ob2-g" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#9bb6dd"/></marker></defs>
+<g font-family="Segoe UI, system-ui, sans-serif">
+<rect x="10" y="8" width="340" height="112" fill="#25262a" stroke="#4d4f54"/>
+<text x="24" y="36" fill="#f7f7fa" font-size="18" font-weight="600">1. Rzeczy z gry</text>
+<text x="24" y="66" fill="#e0e3e6" font-size="16">blacha, rury, broń, ubrania,</text>
+<text x="24" y="90" fill="#e0e3e6" font-size="16">radia, race, deski, kłody…</text>
+
+<rect x="10" y="160" width="340" height="112" fill="#25262a" stroke="#4d4f54"/>
+<text x="24" y="188" fill="#f7f7fa" font-size="18" font-weight="600">2. Schowek stołu</text>
+<text x="24" y="218" fill="#e0e3e6" font-size="16">włóż rzeczy i kliknij</text>
+<text x="24" y="242" fill="#e0e3e6" font-size="16">„Oddaj na punkty”</text>
+
+<rect x="10" y="312" width="340" height="112" fill="#25262a" stroke="#4a6ea1"/>
+<text x="24" y="340" fill="#f7f7fa" font-size="18" font-weight="600">3. Punkty stołu</text>
+<text x="24" y="370" fill="#e0e3e6" font-size="16">złom, mechanika, elektronika,</text>
+<text x="24" y="394" fill="#e0e3e6" font-size="16">proch, tkanina, drewno</text>
+
+<rect x="10" y="464" width="340" height="136" fill="#25262a" stroke="#4d4f54"/>
+<text x="24" y="492" fill="#f7f7fa" font-size="18" font-weight="600">4. Przepis</text>
+<text x="24" y="522" fill="#e0e3e6" font-size="16">punkty + schemat z zadań</text>
+<text x="24" y="546" fill="#e0e3e6" font-size="16">+ narzędzia przy sobie</text>
+<text x="24" y="570" fill="#e0e3e6" font-size="16">+ prąd (cięższe: też gaz)</text>
+
+<rect x="10" y="640" width="340" height="112" fill="#25262a" stroke="#4d4f54"/>
+<text x="24" y="668" fill="#f7f7fa" font-size="18" font-weight="600">5. Gotowa rzecz</text>
+<text x="24" y="698" fill="#e0e3e6" font-size="16">leży na blacie stołu</text>
+<text x="24" y="722" fill="#e0e3e6" font-size="16">(pojazd na ziemi obok stołu)</text>
+
+<line x1="180" y1="122" x2="180" y2="156" stroke="#9bb6dd" stroke-width="2" marker-end="url(#ob2-g)"/>
+<line x1="180" y1="274" x2="180" y2="308" stroke="#9bb6dd" stroke-width="2" marker-end="url(#ob2-g)"/>
+<line x1="180" y1="426" x2="180" y2="460" stroke="#9bb6dd" stroke-width="2" marker-end="url(#ob2-g)"/>
+<line x1="180" y1="602" x2="180" y2="636" stroke="#9bb6dd" stroke-width="2" marker-end="url(#ob2-g)"/>
+<text x="180" y="792" fill="#a2a5ac" font-size="15" text-anchor="middle">Rzecz innego stołu zostaje w schowku,</text>
+<text x="180" y="814" fill="#a2a5ac" font-size="15" text-anchor="middle">a komunikat mówi, gdzie ją oddać.</text>
+</g>
+</svg>
+<figcaption>Rysunek: obieg punktów stołu. Punkty są osobne w każdym stole - nie przenoszą się między stołami.</figcaption>
+</figure>
+<div class="dlaczego"><p>Zamiast handlarza każda rzecz z gry ma wartość w punktach. Zbierasz to, co leży w świecie, i zamieniasz na to, czego w świecie nie ma. Schemat z zadania decyduje, co dokładnie możesz zrobić, więc najlepszy sprzęt zawsze wymaga gry w Jednostce.</p></div>
+</div>
+</section>
+
+<section class="karta" id="stoly">
+<h2>Stoły</h2>
+<div class="tresc">
+<div class="tabela"><table>
+<thead><tr><th>Stół</th><th>Zestaw: 10 blach i…</th><th>Zbiera punkty</th><th>Co robi</th></tr></thead>
+<tbody>
+<tr><td><b>Rusznikarski</b></td><td>rura</td><td>złom, mechanika, proch, elektronika</td><td>amunicja, broń, magazynki, części broni, tłumiki, granaty i ładunki</td></tr>
+<tr><td><b>Optyczny</b></td><td>zestaw naprawczy do elektroniki</td><td>złom, elektronika</td><td>kolimatory, latarki na broń, lunety, dalmierz, noktowizja</td></tr>
+<tr><td><b>Krawiecki</b></td><td>zestaw krawiecki</td><td>tkanina, złom</td><td>odzież myśliwska, mundury, kamizelki, plecaki, hełmy, kamuflaż</td></tr>
+<tr><td><b>Warsztat pojazdów</b></td><td>zestaw naprawczy do opon</td><td>złom, mechanika, elektronika</td><td>motocykl, auta, ponton, Humvee, ciężarówka, koła, drzwi, maski</td></tr>
+<tr><td><b>Budowlany</b></td><td>zwinięty kabel (przedłużacz)</td><td>drewno, złom, elektronika</td><td>domki, schowki, kłódki, meble, AGD, elektryka domków</td></tr>
+</tbody>
+</table></div>
+<h3>Co robią stoły na poziomach 1 / 2 / 3</h3>
+<div class="tabela"><table>
+<thead><tr><th>Stół</th><th><span class="poz">1</span></th><th><span class="poz">2</span></th><th><span class="poz">3</span></th></tr></thead>
+<tbody>
+<tr><td>Rusznikarski</td><td>amunicja myśliwska (.22, śrut, breneka, bełty)</td><td>pistolety, pistolety maszynowe, karabiny myśliwskie, AKM, Saiga, magazynki, amunicja pistoletowa i karabinowa</td><td>broń wojskowa i snajperska, amunicja wojskowa, tłumiki, granaty, ładunki wybuchowe</td></tr>
+<tr><td>Optyczny</td><td>kolimatory, przyrządy mechaniczne, latarki na broń</td><td>lunety myśliwskie i wojskowe, ACOG, dalmierz</td><td>lunety snajperskie, noktowizja</td></tr>
+<tr><td>Krawiecki</td><td>odzież i kamizelka myśliwska, torba, kabura</td><td>mundury, maski gazowe, kamizelki taktyczne, hełmy stalowe, plecaki</td><td>kamizelka płytowa, kamizelki kuloodporne, hełmy balistyczne, ghillie, Gorka, plecak Alice</td></tr>
+<tr><td>Warsztat pojazdów</td><td>motocykl, koła, maski i bagażniki aut</td><td>auta osobowe (Olga, Gunter, Ada, Sarka), drzwi, ponton</td><td>Humvee, ciężarówka M3S i ich części</td></tr>
+</tbody>
+</table></div>
+<p>Stół budowlany ma jeden poziom. To, co na nim zrobisz (domki, większe schowki, lepsze meble i prąd), zależy od <b>poziomu terenu</b> Twojej bazy. Szczegóły: <a href="baza.html#domki">Baza</a>.</p>
+<p>Pełna lista przepisów, kosztów i czasów: <a href="https://claude.ai/artifact/EVUGrfgpFymAyGLkpDB3eV">cennik craftingu (online)</a>.</p>
+</div>
+</section>
+
+<section class="karta" id="zestaw">
+<h2>Zestaw i stawianie stołu</h2>
+<div class="tresc">
+<div class="uklad2">
+<div>
+<ol class="kroki">
+<li><b>Zbierz 10 blach</b> (zestaw bierze 10 sztuk ze stosu) i rzecz stołu z tabeli wyżej.</li>
+<li><b>Złóż zestaw w rękach</b>: jedno trzymasz w rękach, drugie masz w ekwipunku - akcja „Złóż zestaw: stół …”.</li>
+<li><b>Zanieś zestaw na teren bazy</b> - nosi się go oburącz jak skrzynię.</li>
+<li><b>Postaw stół hologramem.</b> Na terenie Twojej flagi, jeden stół każdego rodzaju.</li>
+<li><b>Podłącz prąd</b> i zacznij oddawać rzeczy na punkty.</li>
+</ol>
+<ul>
+<li>Stół stawia tylko gracz z teamem, który ma bazę.</li>
+<li>Ze stołu korzysta tylko Twój team. Obcy nie widzi schowka ani gniazd i nie otworzy okna stołu.</li>
+<li><b>Przeniesienie</b>: pusty stół, młotek w ręce, przytrzymaj <kbd>F</kbd> na „Przenieś stół” (8 s). Stół zamienia się w spakowany zestaw, który zachowuje poziom i punkty. Postawić go może tylko Twój team.</li>
+</ul>
+</div>
+<div>
+<div class="dlaczego"><p>Stół to inwestycja teamu na długie godziny gry, dlatego stoi na terenie bazy i jest chroniony tak samo jak baza: w dni PvE i przy ubezpieczeniu nikt go nie uszkodzi.</p></div>
+<div class="uwaga"><p>W rajdzie (dzień PvP, baza bez ubezpieczenia) stół da się zniszczyć bronią - to około 20 kul karabinu. Zniszczony stół znika razem z zawartością, poziomem i punktami. Tego nie da się cofnąć.</p></div>
+</div>
+</div>
+</div>
+</section>
+
+<section class="karta" id="zasilanie">
+<h2>Prąd i gaz</h2>
+<div class="tresc">
+<div class="uklad2">
+<div>
+<h3>Prąd - zawsze</h3>
+<ul>
+<li>Każda praca stołu (także ulepszenie) wymaga prądu.</li>
+<li>Podłącz stół kablem do <b>pracującego agregatu</b> („Podłącz kabel”) - wprost, przez przedłużacz albo przez gniazdko w domku.</li>
+<li>Lampa na stole świeci, gdy jest prąd. Okno stołu pokazuje „Prąd: jest” albo „Prąd: BRAK”.</li>
+<li>Agregat potrzebuje paliwa - pilnuj go.</li>
+</ul>
+</div>
+<div>
+<h3>Gaz - do cięższej roboty</h3>
+<ul>
+<li>Broń palna, tłumiki, hełmy stalowe i balistyczne, kamizelka płytowa, karoserie, drzwi i maski pojazdów, motocykl i łódź biorą dodatkowo gaz.</li>
+<li>Butlę (mały, średni albo duży pojemnik z gazem) wkładasz w gniazdo stołu.</li>
+<li>Przepis zużywa 2% / 4% / 8% dużej butli na poziomie 1 / 2 / 3. Okno pokazuje, ile gazu zostało.</li>
+<li>Stół budowlany nie ma gniazda na butlę - wystarczy mu prąd.</li>
+</ul>
+</div>
+</div>
+<div class="dlaczego"><p>Prąd to podstawa pracy każdego stołu, więc agregat i paliwo stają się częścią gospodarki bazy. Gaz zużywają tylko cięższe prace z metalem, żeby butle miały znaczenie, ale nie blokowały prostych rzeczy jak amunicja czy ubrania.</p></div>
+</div>
+</section>
+
+<section class="karta" id="punkty">
+<h2>Punkty za rzeczy (oddawanie)</h2>
+<div class="tresc">
+<ol class="kroki">
+<li>Włóż rzeczy do <b>schowka stołu</b> - nie do namiotu ani skrzyni obok.</li>
+<li>W oknie stołu kliknij <b>Oddaj na punkty</b>.</li>
+<li>Rzeczy znikają, a stół dostaje punkty. Komunikat pokazuje, ile czego przybyło.</li>
+</ol>
+<div class="tabela"><table>
+<thead><tr><th>Punkty</th><th>Przykłady (punkty za sztukę)</th><th>Które stoły</th></tr></thead>
+<tbody>
+<tr><td><b>Złom</b></td><td>blacha 5, rura 20, drut 3, pudełko gwoździ 10, drut kolczasty 10, zniszczone koło 30, butla gazowa 5-12; inne metalowe rzeczy (narzędzia, garnki) 5 za kg</td><td>każdy stół</td></tr>
+<tr><td><b>Mechanika</b></td><td>świeca 10, chłodnica 10 (+10 złomu), zestaw do czyszczenia broni 15, kit epoksydowy 5; pistolet 15 (+5 złomu), strzelba albo karabin 15 (+10 złomu), magazynek 2</td><td>rusznikarski, warsztat pojazdów (broń i magazynki tylko rusznikarski)</td></tr>
+<tr><td><b>Elektronika</b></td><td>krótkofalówka (radio ręczne) 20, radiostacja 50, GPS 30, noktowizor 40, zestaw naprawczy do elektroniki 20, lornetka 10, bateria 9V 2, akumulator 15 (+10 złomu)</td><td>rusznikarski, optyczny, warsztat pojazdów, budowlany</td></tr>
+<tr><td><b>Proch</b></td><td>raca (flara) 5, fajerwerki 10, granat 5, granat dymny 3; amunicja - ułamek punktu za nabój</td><td>rusznikarski</td></tr>
+<tr><td><b>Tkanina</b></td><td>ubrania, plecaki, kamizelki 4 za kg; plandeka 5, szmata 1, lina 3, skóry 4-5, worek jutowy 4</td><td>krawiecki</td></tr>
+<tr><td><b>Drewno</b></td><td>deska 10, kłoda 40, drewno opałowe 5, patyk 1</td><td>budowlany</td></tr>
+</tbody>
+</table></div>
+<div class="uklad2">
+<div>
+<h3>Zasady oddawania</h3>
+<ul>
+<li>Każdy stół bierze swoje rzeczy: broń i magazynki tylko rusznikarski, ubrania i tkaninę tylko krawiecki, drewno tylko budowlany. Metalowe rzeczy każdy stół weźmie jako złom.</li>
+<li>Rzecz w złym stole <b>zostaje w schowku</b>, a komunikat mówi, w którym stole ją oddać.</li>
+<li>Zniszczona rzecz daje połowę punktów.</li>
+<li>Stół nie weźmie jedzenia, pełnych butelek, rzeczy z dodatkami albo z zawartością ani magazynków z nabojami. Rozładuj je i opróżnij.</li>
+<li>Zestawów stołów i kartonów NekrLab nie da się oddać na punkty.</li>
+</ul>
+</div>
+<div>
+<div class="dlaczego"><p>Rzecz z innego stołu zostaje w schowku, bo wcześniej w złym stole liczyła się jako złom i przepadała większość jej wartości. Teraz pomyłka nic nie kosztuje - przenosisz rzecz do właściwego stołu.</p></div>
+<div class="wskazowka"><p>Dokładne wartości wszystkich rzeczy są w <a href="https://claude.ai/artifact/EVUGrfgpFymAyGLkpDB3eV">cenniku craftingu</a>.</p></div>
+</div>
+</div>
+</div>
+</section>
+
+<section class="karta" id="schematy">
+<h2>Schematy</h2>
+<div class="tresc">
+<div class="uklad2">
+<div>
+<ul>
+<li>Schematy są <b>tylko w skrzyniach za zadania</b> Jednostki - w każdej skrzyni co najmniej jeden. Nie leżą w świecie i nie ma ich w paczkach Bąka.</li>
+<li>Każdy przepis stołów rusznikarskiego, optycznego, krawieckiego i warsztatu wymaga swojego schematu w stole. Stół budowlany działa bez schematów.</li>
+<li>Schemat wkładasz w gniazdo stołu (wisi w klipsach pod półką). Na pasku stanu okna widać, który schemat jest w stole i ile ma użyć.</li>
+<li>Schemat ma <b>liczbę użyć</b>. Zwykle przepis zabiera 1 użycie, karoseria pojazdu 5, a magazynki i części do broni ze schematu tej broni nie zabierają nic. Pusty schemat znika.</li>
+<li>Opis schematu w ekwipunku mówi, co z niego zrobisz i na jakim poziomie stołu.</li>
+<li>Im wyższy poziom zadania, tym lepsze schematy w skrzyni.</li>
+</ul>
+</div>
+<div>
+<div class="dlaczego"><p>Im lepsza rzecz, tym węższy schemat. Szeroki schemat „wszystkie karabiny” pozwalałby każdemu robić broń snajperską. Dlatego np. SVD ma własny schemat i mało użyć, a amunicja myśliwska - dużo.</p></div>
+<div class="wskazowka"><p>Schemat może wziąć każdy, kto ma do niego dostęp. Trzymaj schematy w stole albo w zamkniętym schowku.</p></div>
+</div>
+</div>
+</div>
+</section>
+
+<section class="karta" id="narzedzia">
+<h2>Narzędzia</h2>
+<div class="tresc">
+<p>Narzędzia z przepisu musisz mieć <b>przy sobie</b> (w rękach albo w ekwipunku). Nie zużywają się. Przykłady:</p>
+<div class="tabela"><table>
+<thead><tr><th>Co robisz</th><th>Narzędzia</th></tr></thead>
+<tbody>
+<tr><td>Amunicja, magazynki</td><td>szczypce</td></tr>
+<tr><td>Pistolety, karabiny</td><td>śrubokręt i piłka do metalu (AKM i cięższa broń także palnik)</td></tr>
+<tr><td>Optyka</td><td>śrubokręt</td></tr>
+<tr><td>Ubrania, kamizelki, plecaki</td><td>zestaw krawiecki (rzeczy skórzane: zestaw kuśnierski)</td></tr>
+<tr><td>Hełmy stalowe</td><td>młotek</td></tr>
+<tr><td>Auta</td><td>klucz, lewarek (klucz do kół) i palnik</td></tr>
+<tr><td>Koła</td><td>lewarek</td></tr>
+<tr><td>Domki</td><td>młotek i piła (od poziomu 3 także szczypce)</td></tr>
+</tbody>
+</table></div>
+<p>Okno stołu przy każdym przepisie pisze, jakich narzędzi brakuje.</p>
+</div>
+</section>
+
+<section class="karta" id="praca">
+<h2>Praca przy stole</h2>
+<div class="tresc">
+<div class="uklad2">
+<div>
+<ul>
+<li>Każda rzecz ma swój czas pracy: od <b>30 s do 12 minut</b>. Czas widać przy przepisie.</li>
+<li>Przykłady: amunicja 45 s - 2 min, magazynki 1-2 min, pistolety 2-3 min, karabiny 4-7 min, optyka 1-6 min, ubrania 1-6 min, auto osobowe 8 min, Humvee 10 min, ciężarówka 12 min, domki 6 / 8 / 10 / 12 min (poziom 2 / 3 / 4 / 5).</li>
+<li>Zostań przy stole (do 4 m). Odejście przerywa pracę - nic nie przepada.</li>
+<li>Stół robi jedną rzecz naraz.</li>
+<li>Pracy, która nie skończy się przed restartem serwera, stół nie zacznie. Komunikat powie, ile zostało do restartu.</li>
+<li>Gotowa rzecz pojawia się na blacie. Pojazd stoi na ziemi obok stołu - potrzeba wolnego, równego miejsca do około 13 m.</li>
+</ul>
+</div>
+<div>
+<div class="dlaczego"><p>Czas przy stole sprawia, że craft ma wagę, a czasy pasują do roboty: nabój robi się szybko, karabin dłużej, a ciężarówkę najdłużej.</p></div>
+<div class="uwaga"><p>Zabierz gotową rzecz z blatu od razu. Leży na stole i może ją wziąć każdy, kto stoi obok.</p></div>
+</div>
+</div>
+</div>
+</section>
+
+<section class="karta" id="okno">
+<h2>Okno stołu</h2>
+<div class="tresc">
+<figure class="podglad"><a href="img/stol_okno.png"><img src="img/stol_okno.png" alt="Podgląd okna stołu rusznikarskiego z listą przepisów i opisem przepisu Mosin" width="1200" height="891" loading="lazy"></a><figcaption>Podgląd okna: stół rusznikarski poziomu 2 w trakcie pracy (przykładowe dane).</figcaption></figure>
+<ul>
+<li>Okno otwierasz przy stole klawiszem <kbd>F</kbd>.</li>
+<li>Zakładki: <b>Wszystkie przepisy</b>, <b>Możesz zrobić</b> (tylko gotowe do zrobienia) i <b>Informacje o stole</b> (zasilanie, gaz, schemat, punkty, co stół przyjmuje, ulepszenie).</li>
+<li>Pole „Szukaj…” filtruje listę. Po prawej opis przepisu: schemat, narzędzia, koszt w punktach stołu, zasilanie i czas pracy. Na szaro to, czego brakuje.</li>
+<li>Pod listą: punkty stołu, komunikaty, pasek postępu, <b>Oddaj na punkty</b> i <b>Zrób</b> (w trakcie pracy: <b>Przerwij</b>).</li>
+</ul>
+</div>
+</section>
+
+<section class="karta" id="ulepszenia">
+<h2>Ulepszenia stołu</h2>
+<div class="tresc">
+<ul>
+<li>Stoły rusznikarski, optyczny, krawiecki i warsztat mają poziomy 1-3. Zestaw stawia stół poziomu 1.</li>
+<li>Na poziom 2 i 3 potrzebujesz <b>schematu stołu</b> (np. „stół Rusznikarski 2”, ma 1 użycie), punktów stołu, narzędzia i prądu.</li>
+<li>Ulepszenie jest pierwszą pozycją na liście przepisów: „&gt;&gt; Ulepszenie stołu do poziomu N”. Trwa 5 minut (na 2) albo 10 minut (na 3).</li>
+<li>Orientacyjnie to około 10 godzin gry jednego gracza na poziom 2 i 30 godzin na poziom 3. Team zbiera to odpowiednio szybciej.</li>
+</ul>
+<p>Dokładne koszty ulepszeń są w <a href="https://claude.ai/artifact/EVUGrfgpFymAyGLkpDB3eV">cenniku craftingu</a>.</p>
+</div>
+</section>
+
+<section class="karta" id="wraki">
+<h2>Palnik i wraki</h2>
+<div class="tresc">
+<div class="uklad2">
+<div>
+<ol class="kroki">
+<li>Weź palnik z butlą gazową do rąk.</li>
+<li>Celuj we wrak auta i wybierz „Tnij wrak na złom” (20 s, 5% dużej butli).</li>
+<li>Części wypadają do ekwipunku albo pod nogi.</li>
+</ol>
+</div>
+<div>
+<ul>
+<li>Osobówka daje 1 losowanie: 3 blachy, rura, świeca zapłonowa albo chłodnica.</li>
+<li>Ciężarówki i autobusy - 2 losowania, maszyny górnicze i samolot - 3.</li>
+<li>Ten sam wrak potniesz znowu po 2 godzinach.</li>
+</ul>
+</div>
+</div>
+<div class="wskazowka"><p>Wraki to dobre źródło blach na zestawy stołów i złomu na pierwsze przepisy.</p></div>
+</div>
+</section>
+</main>
+<footer class="stan">
+<div class="stan-in"><span>Crafting na stołach</span><span>Pełny cennik craftingu: <a href="https://claude.ai/artifact/EVUGrfgpFymAyGLkpDB3eV">strona cennika (online)</a></span><span>NekrLab · Livonia · stan na 20.12.2026</span></div>
+</footer>
+</body>
+</html>

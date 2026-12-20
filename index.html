@@ -1,0 +1,251 @@
+<!doctype html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Start - poradnik NekrLab</title>
+<meta name="description" content="Poradnik gracza serwera DayZ NekrLab (Livonia): co to za serwer, pierwsze kroki, klawisze i działy poradnika.">
+<link rel="icon" type="image/png" href="img/ikona.png">
+<link rel="stylesheet" href="css/styl.css">
+</head>
+<body>
+<header class="gora">
+<div class="gora-in">
+<a class="logo" href="index.html" title="Poradnik NekrLab - start"><img src="img/logo_napis.png" alt="NekrLab" width="900" height="274"></a>
+<nav class="menu" aria-label="Działy poradnika">
+<a href="index.html" aria-current="page">Start</a>
+<a href="panel.html">Panel gracza</a>
+<a href="jednostka.html">Jednostka i zadania</a>
+<a href="crafting.html">Crafting</a>
+<a href="baza.html">Baza</a>
+<a href="pojazdy.html">Pojazdy</a>
+<a href="pvp.html">PvP / PvE</a>
+<a href="ustawki.html">Ustawki</a>
+<a href="swiat.html">Świat</a>
+<a href="pomoc.html">Pomoc</a>
+<a href="faq.html">FAQ</a>
+</nav>
+</div>
+</header>
+<main class="strona">
+<div class="naglowek">
+<p class="sciezka">Poradnik gracza</p>
+<h1>NekrLab - serwer DayZ na Livonii</h1>
+<p class="pod">Tu nie ma handlarza. Postęp idzie przez zadania Jednostki wojskowej, crafting na stołach i budowę bazy teamu. Podstawy znajdziesz w świecie, a lepszy sprzęt zrobisz sam.</p>
+</div>
+
+<div class="kafle" aria-label="Najważniejsze liczby">
+<div class="kafel"><span>Mapa</span><strong>Livonia</strong><small>zalesiona, rzeki i jeziora</small></div>
+<div class="kafel"><span>Restart serwera</span><strong>co 4 h</strong><small>odliczanie: Strona główna panelu</small></div>
+<div class="kafel"><span>Panel gracza</span><strong><kbd>M</kbd> / <kbd>F9</kbd></strong><small>pomoc: <kbd>F10</kbd></small></div>
+<div class="kafel"><span>Poziomy teamu</span><strong>1 - 5</strong><small>od 0 · 1500 · 4500 · 10&nbsp;000 · 20&nbsp;000&nbsp;PD</small></div>
+<div class="kafel"><span>Team</span><strong>4 - 8 osób</strong><small>limit rośnie z poziomem</small></div>
+<div class="kafel"><span>Teren bazy</span><strong>40 - 60 m</strong><small>promień od flagi</small></div>
+</div>
+
+<section class="karta" id="co-to">
+<h2>Co to za serwer</h2>
+<div class="tresc">
+<div class="uklad2">
+<div>
+<ul>
+<li><b>W świecie</b> leżą podstawy: broń cywilna razem z amunicją i magazynkami, jedzenie, leki, narzędzia i surowce na stoły.</li>
+<li><b>Lepsza broń, amunicja wojskowa, optyka, stroje i kamizelki</b> są tylko z craftu na stołach. Do przepisów potrzebne są schematy, a schematy są za zadania.</li>
+<li><b>Jednostka wojskowa</b> to bezpieczny posterunek z postaciami. Bierzesz tam zadania z teamem, odbierasz zapłatę i wydajesz PD.</li>
+<li><b>PD</b> (punkty drużyny) podnoszą poziom teamu i terenu: większa baza, więcej członków, domki.</li>
+<li><b>Baza</b>: flaga teamu wyznacza teren. Stawiasz na nim stoły, namioty, a od poziomu 2 domki.</li>
+<li><b>Dni PvP i PvE</b>: tryb zależy od dnia. Jednostka jest zawsze strefą PvE.</li>
+<li><b>Pojazdy</b> robisz w warsztacie pojazdów. Należą do Twojego teamu.</li>
+<li><b>Ustawki</b>: mecze DM i TDM na arenach, bez ryzyka dla Twoich rzeczy.</li>
+</ul>
+</div>
+<div>
+<div class="dlaczego"><p>Każda lepsza rzecz ma swoją drogę: zadanie z teamem, schemat w skrzyni, punkty ze zebranych rzeczy i praca przy stole. Dzięki temu liczy się gra zespołowa, a nie szczęście przy jednym znalezisku.</p></div>
+<div class="wskazowka"><p>W grze masz skrót tych zasad: <b>M &gt; Poradnik</b>. Ta strona opisuje wszystko dokładniej.</p></div>
+</div>
+</div>
+</div>
+</section>
+
+<section class="karta" id="sciezka">
+<h2>Ścieżka rozwoju</h2>
+<div class="tresc">
+<figure class="rysunek">
+<svg class="svg-w" viewBox="0 0 1000 300" role="img" aria-labelledby="sr1-t">
+<title id="sr1-t">Ścieżka rozwoju: świat, Jednostka i zadania, stoły i craft, baza i domki</title>
+<defs><marker id="sr1-g" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#9bb6dd"/></marker></defs>
+<g font-family="Segoe UI, system-ui, sans-serif">
+<rect x="10" y="14" width="224" height="176" fill="#25262a" stroke="#4d4f54"/>
+<rect x="10" y="14" width="224" height="40" fill="#242528" stroke="#4d4f54"/>
+<text x="24" y="40" fill="#f7f7fa" font-size="17" font-weight="600">1. Świat</text>
+<text x="24" y="82" fill="#e0e3e6" font-size="14">broń cywilna z amunicją</text>
+<text x="24" y="106" fill="#e0e3e6" font-size="14">jedzenie, woda, leki</text>
+<text x="24" y="130" fill="#e0e3e6" font-size="14">narzędzia, blachy, rury</text>
+<text x="24" y="154" fill="#e0e3e6" font-size="14">flaga i rzeczy na maszt</text>
+
+<rect x="262" y="14" width="224" height="176" fill="#25262a" stroke="#4a6ea1"/>
+<rect x="262" y="14" width="224" height="40" fill="#242528" stroke="#4a6ea1"/>
+<text x="276" y="40" fill="#f7f7fa" font-size="17" font-weight="600">2. Jednostka i zadania</text>
+<text x="276" y="82" fill="#e0e3e6" font-size="14">zadania z teamem</text>
+<text x="276" y="106" fill="#e0e3e6" font-size="14">PD dla teamu = poziom</text>
+<text x="276" y="130" fill="#e0e3e6" font-size="14">skrzynia: amunicja</text>
+<text x="276" y="154" fill="#e0e3e6" font-size="14">i schemat craftu</text>
+
+<rect x="514" y="14" width="224" height="176" fill="#25262a" stroke="#4d4f54"/>
+<rect x="514" y="14" width="224" height="40" fill="#242528" stroke="#4d4f54"/>
+<text x="528" y="40" fill="#f7f7fa" font-size="17" font-weight="600">3. Stoły i craft</text>
+<text x="528" y="82" fill="#e0e3e6" font-size="14">rzeczy z gry = punkty</text>
+<text x="528" y="106" fill="#e0e3e6" font-size="14">punkty + schemat = przepis</text>
+<text x="528" y="130" fill="#e0e3e6" font-size="14">broń, optyka, stroje</text>
+<text x="528" y="154" fill="#e0e3e6" font-size="14">pojazdy z warsztatu</text>
+
+<rect x="766" y="14" width="224" height="176" fill="#25262a" stroke="#4d4f54"/>
+<rect x="766" y="14" width="224" height="40" fill="#242528" stroke="#4d4f54"/>
+<text x="780" y="40" fill="#f7f7fa" font-size="17" font-weight="600">4. Baza i domki</text>
+<text x="780" y="82" fill="#e0e3e6" font-size="14">flaga = teren teamu</text>
+<text x="780" y="106" fill="#e0e3e6" font-size="14">poziom terenu z PD</text>
+<text x="780" y="130" fill="#e0e3e6" font-size="14">domki, schowki, prąd</text>
+<text x="780" y="154" fill="#e0e3e6" font-size="14">ochrona i ubezpieczenie</text>
+
+<line x1="236" y1="102" x2="258" y2="102" stroke="#9bb6dd" stroke-width="2" marker-end="url(#sr1-g)"/>
+<line x1="488" y1="102" x2="510" y2="102" stroke="#9bb6dd" stroke-width="2" marker-end="url(#sr1-g)"/>
+<line x1="740" y1="102" x2="762" y2="102" stroke="#9bb6dd" stroke-width="2" marker-end="url(#sr1-g)"/>
+<path d="M878 192 V 240 H 374 V 196" fill="none" stroke="#8f9199" stroke-width="1.5" stroke-dasharray="6 5" marker-end="url(#sr1-g)"/>
+<text x="626" y="266" fill="#a2a5ac" font-size="14" text-anchor="middle">wyższy poziom teamu: trudniejsze zadania, lepsze schematy, większa baza</text>
+</g>
+</svg>
+<svg class="svg-n" viewBox="0 0 360 780" role="img" aria-labelledby="sr2-t">
+<title id="sr2-t">Ścieżka rozwoju: świat, Jednostka i zadania, stoły i craft, baza i domki</title>
+<defs><marker id="sr2-g" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#9bb6dd"/></marker></defs>
+<g font-family="Segoe UI, system-ui, sans-serif">
+<rect x="10" y="8" width="300" height="150" fill="#25262a" stroke="#4d4f54"/>
+<rect x="10" y="8" width="300" height="38" fill="#242528" stroke="#4d4f54"/>
+<text x="24" y="33" fill="#f7f7fa" font-size="18" font-weight="600">1. Świat</text>
+<text x="24" y="72" fill="#e0e3e6" font-size="16">broń cywilna z amunicją</text>
+<text x="24" y="96" fill="#e0e3e6" font-size="16">jedzenie, woda, leki</text>
+<text x="24" y="120" fill="#e0e3e6" font-size="16">narzędzia, blachy, rury</text>
+<text x="24" y="144" fill="#e0e3e6" font-size="16">flaga i rzeczy na maszt</text>
+
+<rect x="10" y="200" width="300" height="150" fill="#25262a" stroke="#4a6ea1"/>
+<rect x="10" y="200" width="300" height="38" fill="#242528" stroke="#4a6ea1"/>
+<text x="24" y="225" fill="#f7f7fa" font-size="18" font-weight="600">2. Jednostka i zadania</text>
+<text x="24" y="264" fill="#e0e3e6" font-size="16">zadania z teamem</text>
+<text x="24" y="288" fill="#e0e3e6" font-size="16">PD dla teamu = poziom</text>
+<text x="24" y="312" fill="#e0e3e6" font-size="16">skrzynia: amunicja</text>
+<text x="24" y="336" fill="#e0e3e6" font-size="16">i schemat craftu</text>
+
+<rect x="10" y="392" width="300" height="150" fill="#25262a" stroke="#4d4f54"/>
+<rect x="10" y="392" width="300" height="38" fill="#242528" stroke="#4d4f54"/>
+<text x="24" y="417" fill="#f7f7fa" font-size="18" font-weight="600">3. Stoły i craft</text>
+<text x="24" y="456" fill="#e0e3e6" font-size="16">rzeczy z gry = punkty</text>
+<text x="24" y="480" fill="#e0e3e6" font-size="16">punkty + schemat = przepis</text>
+<text x="24" y="504" fill="#e0e3e6" font-size="16">broń, optyka, stroje</text>
+<text x="24" y="528" fill="#e0e3e6" font-size="16">pojazdy z warsztatu</text>
+
+<rect x="10" y="584" width="300" height="150" fill="#25262a" stroke="#4d4f54"/>
+<rect x="10" y="584" width="300" height="38" fill="#242528" stroke="#4d4f54"/>
+<text x="24" y="609" fill="#f7f7fa" font-size="18" font-weight="600">4. Baza i domki</text>
+<text x="24" y="648" fill="#e0e3e6" font-size="16">flaga = teren teamu</text>
+<text x="24" y="672" fill="#e0e3e6" font-size="16">poziom terenu z PD</text>
+<text x="24" y="696" fill="#e0e3e6" font-size="16">domki, schowki, prąd</text>
+<text x="24" y="720" fill="#e0e3e6" font-size="16">ochrona i ubezpieczenie</text>
+
+<line x1="160" y1="160" x2="160" y2="196" stroke="#9bb6dd" stroke-width="2" marker-end="url(#sr2-g)"/>
+<line x1="160" y1="352" x2="160" y2="388" stroke="#9bb6dd" stroke-width="2" marker-end="url(#sr2-g)"/>
+<line x1="160" y1="544" x2="160" y2="580" stroke="#9bb6dd" stroke-width="2" marker-end="url(#sr2-g)"/>
+<path d="M312 660 H 340 V 275 H 316" fill="none" stroke="#8f9199" stroke-width="1.5" stroke-dasharray="6 5" marker-end="url(#sr2-g)"/>
+<text x="160" y="764" fill="#a2a5ac" font-size="15" text-anchor="middle">wyższy poziom: lepsze schematy, większa baza</text>
+</g>
+</svg>
+<figcaption>Rysunek: tak rośnie gracz i team. Wyższy poziom teamu otwiera trudniejsze zadania z lepszymi schematami i większy teren bazy.</figcaption>
+</figure>
+</div>
+</section>
+
+<section class="karta" id="pierwsze-kroki">
+<h2>Pierwsze kroki (dla nowego gracza)</h2>
+<div class="tresc">
+<div class="uklad2">
+<div>
+<ol class="kroki">
+<li><b>Sprawdź, co masz.</b> Na start dostajesz mały plecak, czapkę, rękawiczki, nóż kuchenny, zapałki i puszkę jedzenia.</li>
+<li><b>Otwórz panel gracza</b> klawiszem <kbd>M</kbd> (albo <kbd>F9</kbd>). Otwiera się na mapie, a niebieska strzałka to Ty. Zakładka <b>Poradnik</b> ma zasady w skrócie.</li>
+<li><b>Zbierz podstawy</b>: broń cywilną z amunicją, jedzenie, wodę, leki i narzędzia. Zobacz, <a href="swiat.html#gdzie-szukac">gdzie czego szukać</a>.</li>
+<li><b>Załóż team</b> w <b>M &gt; Team</b> albo przyjmij zaproszenie od lidera. Gracz bez teamu też gra, ale baza, stoły i pojazdy są teamowe.</li>
+<li><b>Idź do Jednostki wojskowej</b> (zielony zamek na mapie). To strefa PvE. Podejdź do kpt. Wrony, naciśnij <kbd>F</kbd> i weź pierwsze zadanie poziomu 1.</li>
+<li><b>Zbieraj na bazę</b>: flagę, linę, drut, gwoździe, młotek, a na pierwszy stół 10 blach i rurę.</li>
+<li><b>Postaw maszt i wciągnij flagę teamu.</b> Masz teren bazy i 14 dni ochrony na start.</li>
+<li><b>Postaw stół</b>, podłącz go do agregatu i oddawaj rzeczy na punkty. Szczegóły: <a href="crafting.html">Crafting</a>.</li>
+</ol>
+</div>
+<div>
+<div class="wskazowka"><p>Pierwsze zadanie weź od razu, nawet w pojedynkę. Skrzynia zawsze ma amunicję i schemat, a PD od pierwszego zadania liczą się do poziomu teamu.</p></div>
+<div class="wskazowka"><p>Problem w grze (utknąłeś, zgubione rzeczy, błąd)? Naciśnij <kbd>F10</kbd> - odpowie BIG ADMIN. Zobacz <a href="pomoc.html">Pomoc</a>.</p></div>
+<div class="dlaczego"><p>Na starcie najważniejszy jest team i flaga. Zadania dają PD całemu teamowi, a dopiero teren bazy pozwala postawić stoły, na których powstaje lepszy sprzęt.</p></div>
+</div>
+</div>
+</div>
+</section>
+
+<section class="karta" id="klawisze">
+<h2>Klawisze</h2>
+<div class="tresc">
+<div class="tabela"><table>
+<thead><tr><th>Klawisz</th><th>Co robi</th></tr></thead>
+<tbody>
+<tr><td><kbd>M</kbd> albo <kbd>F9</kbd></td><td>Panel gracza (otwiera się na mapie). Zamykasz go <kbd>Esc</kbd>, tym samym klawiszem albo X.</td></tr>
+<tr><td><kbd>F10</kbd></td><td>Zgłoszenie do BIG ADMIN (zakładka „Zgłoszenie (F10)” w panelu).</td></tr>
+<tr><td><kbd>F</kbd></td><td>Rozmowa z postacią w Jednostce („Porozmawiaj”), okno stołu i inne akcje przy obiektach.</td></tr>
+<tr><td><kbd>1</kbd> - <kbd>6</kbd></td><td>Wybór odpowiedzi w rozmowie z postacią. <kbd>Spacja</kbd> albo klik pokazuje od razu całą kwestię.</td></tr>
+<tr><td><kbd>Enter</kbd></td><td>Czat w grze - wiadomość idzie tylko do Twojego teamu.</td></tr>
+<tr><td><kbd>C</kbd></td><td>Pasy bezpieczeństwa w aucie (zapnij / odepnij).</td></tr>
+</tbody>
+</table></div>
+</div>
+</section>
+
+<section class="karta" id="w-skrocie">
+<h2>Najważniejsze w skrócie</h2>
+<div class="tresc">
+<div class="uklad2">
+<ol>
+<li>Broń cywilną z amunicją, jedzenie, leki i narzędzia znajdziesz w świecie.</li>
+<li>Jednostka wojskowa to strefa bezpieczna. Z teamem bierzesz tam zadania: oczyszczanie terenu, obronę punktu, a w dni PvP konwój.</li>
+<li>Za zadanie team dostaje PD, a każdy, kto był na miejscu, skrzynię z amunicją i schematem.</li>
+<li>Lepszą broń, amunicję, lunety i ubrania robisz tylko na stołach, ze schematów z zadań.</li>
+<li>PD podnoszą poziom teamu i terenu. Wydajesz je u Bąka (paczki) i Zielińskiej (leczenie), a poziom zostaje.</li>
+</ol>
+<ol start="6">
+<li>Baza: team, maszt i flaga. Od poziomu 2 stawiasz domki hologramem.</li>
+<li>W dni PvE i z ubezpieczeniem terenu (tylko za dostawy) nikt nie wejdzie do Waszej bazy.</li>
+<li>Pojazdy robi warsztat pojazdów. Należą do Twojego teamu, obcy jedzie tylko jako pasażer.</li>
+<li>Ustawki (M &gt; Ustawki): mecze DM i TDM, Twoje rzeczy czekają w depozycie.</li>
+<li>Problem w grze? <kbd>F10</kbd> - zgłoszenie do BIG ADMIN.</li>
+</ol>
+</div>
+</div>
+</section>
+
+<section class="karta" id="dzialy">
+<h2>Działy poradnika</h2>
+<div class="tresc">
+<div class="dzialy">
+<a class="dzial" href="panel.html"><b>Panel gracza</b><span>Każda zakładka panelu M / F9, kompas i to, co widać na ekranie.</span></a>
+<a class="dzial" href="jednostka.html"><b>Jednostka i zadania</b><span>Postacie, zadania, skrzynia, PD i poziomy, wydawanie PD.</span></a>
+<a class="dzial" href="crafting.html"><b>Crafting</b><span>Stoły, zasilanie, punkty za rzeczy, schematy, ulepszenia.</span></a>
+<a class="dzial" href="baza.html"><b>Baza</b><span>Flaga i teren, domki, schowki, prąd, ubezpieczenie, rajd.</span></a>
+<a class="dzial" href="pojazdy.html"><b>Pojazdy</b><span>Warsztat, właściciel, kartka papieru, jazda.</span></a>
+<a class="dzial" href="pvp.html"><b>PvP / PvE</b><span>Dni, strefy i co zmienia dzień PvP.</span></a>
+<a class="dzial" href="ustawki.html"><b>Ustawki</b><span>DM i TDM na arenach, ranking, zakład o PD.</span></a>
+<a class="dzial" href="swiat.html"><b>Świat i przetrwanie</b><span>Gdzie szukać rzeczy, start postaci, zupy, skrzynie.</span></a>
+<a class="dzial" href="pomoc.html"><b>Pomoc</b><span>F10 (BIG ADMIN), Discord, typowe kłopoty.</span></a>
+<a class="dzial" href="faq.html"><b>FAQ</b><span>Najczęstsze pytania i krótkie odpowiedzi.</span></a>
+</div>
+</div>
+</section>
+</main>
+<footer class="stan">
+<div class="stan-in"><span>Start</span><span>Pełny cennik craftingu: <a href="https://claude.ai/artifact/EVUGrfgpFymAyGLkpDB3eV">strona cennika (online)</a></span><span>NekrLab · Livonia · stan na 20.12.2026</span></div>
+</footer>
+</body>
+</html>

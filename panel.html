@@ -1,0 +1,389 @@
+<!doctype html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Panel gracza (M / F9) - poradnik NekrLab</title>
+<meta name="description" content="Panel gracza NekrLab: strona główna, mapa i znaczniki, kompas, czat, team, zadania, ustawki, terytorium, zgłoszenia, ustawienia i elementy na ekranie.">
+<link rel="icon" type="image/png" href="img/ikona.png">
+<link rel="stylesheet" href="css/styl.css">
+</head>
+<body>
+<header class="gora">
+<div class="gora-in">
+<a class="logo" href="index.html" title="Poradnik NekrLab - start"><img src="img/logo_napis.png" alt="NekrLab" width="900" height="274"></a>
+<nav class="menu" aria-label="Działy poradnika">
+<a href="index.html">Start</a>
+<a href="panel.html" aria-current="page">Panel gracza</a>
+<a href="jednostka.html">Jednostka i zadania</a>
+<a href="crafting.html">Crafting</a>
+<a href="baza.html">Baza</a>
+<a href="pojazdy.html">Pojazdy</a>
+<a href="pvp.html">PvP / PvE</a>
+<a href="ustawki.html">Ustawki</a>
+<a href="swiat.html">Świat</a>
+<a href="pomoc.html">Pomoc</a>
+<a href="faq.html">FAQ</a>
+</nav>
+</div>
+</header>
+<main class="strona">
+<div class="naglowek">
+<p class="sciezka">Poradnik gracza</p>
+<h1>Panel gracza (M / F9)</h1>
+<p class="pod">Wszystko, co serwer dodaje do gry, masz w jednym oknie. Otwierasz je klawiszem <kbd>M</kbd> albo <kbd>F9</kbd>, zamykasz <kbd>Esc</kbd>, tym samym klawiszem albo X w prawym górnym rogu. Panel zawsze otwiera się na mapie.</p>
+</div>
+
+<nav class="spis" aria-label="Na tej stronie"><b>Na tej stronie</b>
+<a href="#zakladki">Zakładki</a><a href="#strona-glowna">Strona główna</a><a href="#mapa">Mapa i znaczniki</a><a href="#kompas">Kompas</a><a href="#czat">Czat</a><a href="#team">Team</a><a href="#zadania">Zadania</a><a href="#ustawki">Ustawki</a><a href="#terytorium">Terytorium</a><a href="#zgloszenie">Zgłoszenie (F10)</a><a href="#ustawienia">Ustawienia</a><a href="#poradnik">Poradnik</a><a href="#ekran">Na ekranie</a>
+</nav>
+
+<section class="karta" id="zakladki">
+<h2>Zakładki panelu</h2>
+<div class="tresc">
+<p>Zakładki są w wąskim pasku u góry okna, w tej kolejności:</p>
+<div class="tabela"><table>
+<thead><tr><th>Zakładka</th><th>Co tam jest</th></tr></thead>
+<tbody>
+<tr><td><a href="#mapa">Mapa</a></td><td>Mapa świata, Twoja strzałka, team, pojazdy teamu i znaczniki. Od niej panel się zaczyna.</td></tr>
+<tr><td><a href="#strona-glowna">Strona główna</a></td><td>Tryb dnia (PvP / PvE), gracze online, czas do restartu, zasady, aktualności, przyciski Discorda i wiki.</td></tr>
+<tr><td><a href="#poradnik">Poradnik</a></td><td>Najważniejsze zasady i podstawy craftingu w skrócie.</td></tr>
+<tr><td><a href="#czat">Czat</a></td><td>Czat globalny i rozmowy prywatne.</td></tr>
+<tr><td><a href="#team">Team</a></td><td>Zakładanie teamu, zaproszenia, członkowie, lider.</td></tr>
+<tr><td><a href="#zadania">Zadania</a></td><td>Twoje zadanie z Jednostki, PD teamu i poziomy.</td></tr>
+<tr><td><a href="#ustawki">Ustawki</a></td><td>Mecze DM i TDM: pokoje, zaproszenia, ranking.</td></tr>
+<tr><td><a href="#terytorium">Terytorium</a></td><td>Baza teamu, ubezpieczenie, dziennik bazy, alarmy.</td></tr>
+<tr><td><a href="#zgloszenie">Zgłoszenie (F10)</a></td><td>Pomoc BIG ADMIN.</td></tr>
+<tr><td><a href="#ustawienia">Ustawienia</a></td><td>Co z NekrLab widać na ekranie, tryb streamera.</td></tr>
+</tbody>
+</table></div>
+<div class="wskazowka"><p>Na dole okna jest pasek stanu: nazwa otwartej zakładki, liczba graczy online, Twój ping oraz godzina w grze i prawdziwa.</p></div>
+</div>
+</section>
+
+<section class="karta" id="strona-glowna">
+<h2>Strona główna</h2>
+<div class="tresc">
+<figure class="podglad"><a href="img/panel_strona_glowna.png"><img src="img/panel_strona_glowna.png" alt="Podgląd okna: strona główna panelu gracza z kafelkami i przyciskiem Discord serwera" width="1920" height="670" loading="lazy"></a><figcaption>Podgląd okna: Strona główna z przyciskami „Wiki serwera” i „Discord serwera” (przykładowe dane).</figcaption></figure>
+<div class="uklad2">
+<div>
+<h3>Kafelki u góry</h3>
+<ul>
+<li><b>Tryb dziś</b> - <span class="pvp">PvP</span> na czerwono albo <span class="pve">PvE</span> na zielono. W nawiasie widać, jaki będzie następny dzień.</li>
+<li><b>Graczy online</b>, <b>Twój czas w tej sesji</b> i <b>godzina w grze</b>.</li>
+<li><b>Restart serwera</b> - o której i za ile.</li>
+</ul>
+</div>
+<div>
+<h3>Karty i przyciski</h3>
+<ul>
+<li><b>O serwerze i zasady</b> - powitanie, harmonogram PvP / PvE, Twój obecny tryb i zasady serwera.</li>
+<li><b>Aktualności</b> - zmiany na serwerze, najnowsze na górze.</li>
+<li><b>Discord serwera</b> - otwiera Discorda w przeglądarce, a link trafia też do schowka.</li>
+<li><b>Wiki serwera</b> - otwiera w przeglądarce stronę z poradnikami dla graczy (link też trafia do schowka).</li>
+</ul>
+</div>
+</div>
+<div class="dlaczego"><p>Wszystko, co dotyczy dzisiejszego dnia, jest w jednym miejscu: tryb PvP / PvE, czas do restartu i nowości. Zanim ruszysz na zadanie albo rajd, rzuć tu okiem.</p></div>
+</div>
+</section>
+
+<section class="karta" id="mapa">
+<h2>Mapa i znaczniki</h2>
+<div class="tresc">
+<figure class="podglad"><a href="img/panel_mapa.png"><img src="img/panel_mapa.png" alt="Podgląd okna: mapa z Twoją strzałką, teamem, znacznikami i kolumną Znaczniki" width="1920" height="1080" loading="lazy"></a><figcaption>Podgląd okna: Mapa z prawą kolumną „Znaczniki” (przykładowe dane, mapa uproszczona).</figcaption></figure>
+<div class="uklad2">
+<div>
+<h3>Jak dodać znacznik</h3>
+<ol class="kroki">
+<li>Kliknij miejsce na mapie (bez przeciągania). Kółko myszy przybliża, przeciąganie przesuwa mapę.</li>
+<li>Wpisz nazwę i wybierz ikonę oraz kolor strzałkami (32 ikony, 8 kolorów).</li>
+<li>Ustaw, kto widzi znacznik: <b>tylko Ty</b> albo <b>cały team</b>.</li>
+<li>Kliknij <b>Dodaj znacznik</b>.</li>
+</ol>
+<ul>
+<li>Masz do 50 własnych znaczników. Klik na liście pokazuje znacznik na mapie.</li>
+<li><b>[T]</b> przy nazwie to znacznik teamu - usuwa go autor albo lider. <b>[K]</b> oznacza, że znacznik jest na kompasie.</li>
+<li><b>Usuń zaznaczony (2x)</b> - trzeba kliknąć dwa razy, żeby nie skasować przez pomyłkę.</li>
+<li><b>Wycentruj</b> wraca mapą do Ciebie.</li>
+</ul>
+</div>
+<div>
+<h3>Co widać na mapie</h3>
+<ul class="legenda">
+<li><img src="img/ikony/znak_ty.png" alt=""><span>Niebieska strzałka - Ty i kierunek, w który patrzysz.</span></li>
+<li><img src="img/ikony/znak_jednostka.png" alt=""><span>Zielony zamek - Jednostka wojskowa, wokół zielone koło strefy PvE.</span></li>
+<li><img src="img/ikony/znak_baza.png" alt=""><span>Fioletowy zamek „Baza” - baza Twojego teamu.</span></li>
+<li><img src="img/ikony/znak_auto.png" alt=""><span>Niebieskie auto albo łódź - pojazdy Twojego teamu, z całej mapy.</span></li>
+<li><img src="img/ikony/znak_zadanie.png" alt=""><span>Czerwona czaszka „Zadanie: …” - miejsce Twojego zadania (po „Zaznacz na mapie i kompasie”).</span></li>
+<li><img src="img/ikony/znak_konwoj.png" alt=""><span>Pomarańczowe auto - ciężarówka konwoju; jej miejsce co 5 minut widzą wszyscy.</span></li>
+<li><img src="img/ikony/znak_arena.png" alt=""><span>Niebieski celownik - arena ustawek.</span></li>
+<li><img src="img/ikony/znak_pinezka.png" alt=""><span>Twoje znaczniki i znaczniki teamu - w wybranych kolorach.</span></li>
+</ul>
+<p>Członkowie teamu to zielone kropki z nickami. Koła stref: zielone = PvE, czerwone = PvP.</p>
+</div>
+</div>
+<div class="dlaczego"><p>Zwykła mapa gry nie pokazuje, gdzie jesteś. Mapa w panelu pokazuje Ciebie, team i Wasze pojazdy, żeby łatwo się znaleźć i umówić, ale obcy nie widzą ani Was, ani Waszej bazy.</p></div>
+</div>
+</section>
+
+<section class="karta" id="kompas">
+<h2>Kompas</h2>
+<div class="tresc">
+<ul>
+<li>Pasek u góry ekranu pokazuje kierunki świata.</li>
+<li><b>Znaczniki na kompasie</b>: zaznacz znacznik na liście w zakładce Mapa i kliknij <b>Pokaż na kompasie</b>. Tym samym przyciskiem go zdejmiesz.</li>
+<li><b>Gracze teamu</b>: ich nicki stoją w kierunku, w którym są. Gdy ktoś jest na środku kompasu, widać też odległość.</li>
+<li><b>Zadanie</b>: w zakładce Zadania kliknij <b>Zaznacz na mapie i kompasie</b>. Odległość do celu widać, gdy patrzysz prosto na znacznik.</li>
+<li>Kompas włączysz i wyłączysz przyciskiem <b>Kompas</b> na mapie albo w Ustawieniach.</li>
+</ul>
+</div>
+</section>
+
+<section class="karta" id="czat">
+<h2>Czat</h2>
+<div class="tresc">
+<figure class="podglad"><a href="img/panel_czat.png"><img src="img/panel_czat.png" alt="Podgląd okna: czat globalny" width="1920" height="418" loading="lazy"></a><figcaption>Podgląd okna: Czat, karta „Globalny” (przykładowe wiadomości).</figcaption></figure>
+<div class="uklad2">
+<div>
+<h3>Globalny</h3>
+<ul>
+<li>Widzą go wszyscy gracze online.</li>
+<li>Wiadomość ma do 200 znaków, możesz wysłać jedną co 2 sekundy.</li>
+<li><b>@nick</b> w wiadomości daje tej osobie powiadomienie.</li>
+<li><b>[TAG]</b> przed nickiem to team gracza.</li>
+</ul>
+<h3>Czat pod Enter (w grze)</h3>
+<p>Zwykły czat gry pod <kbd>Enter</kbd> trafia <b>tylko do Twojego teamu</b> (członkowie online). Bez teamu dostaniesz powiadomienie, że nie ma do kogo pisać.</p>
+</div>
+<div>
+<h3>Prywatne</h3>
+<ul>
+<li>Rozmowy jeden na jeden z graczami online - wybierz gracza z listy albo wcześniejszą rozmowę.</li>
+<li>Historia rozmów i lista zablokowanych są zapisane u Ciebie na komputerze.</li>
+<li><b>Zablokuj</b> ukrywa wiadomości tej osoby (prywatne i na globalnym). Ona o tym nie wie.</li>
+<li>Rozmowy prywatne są zapisywane dla administracji.</li>
+</ul>
+<p>Ikona dymku obok odznaki PvP / PvE: <img class="ikona" src="img/ikony/czat.png" alt="">niebieska = nowe na czacie globalnym, <img class="ikona" src="img/ikony/czat_priv.png" alt="">czerwona = nowa wiadomość prywatna.</p>
+</div>
+</div>
+<div class="dlaczego"><p>Czat pod Enter idzie tylko do teamu, więc rozmowy o bazie, trasie i planach nie trafiają do obcych. Na globalnym umawiasz się z innymi, na prywatnym załatwiasz sprawy we dwóch.</p></div>
+</div>
+</section>
+
+<section class="karta" id="team">
+<h2>Team</h2>
+<div class="tresc">
+<figure class="podglad"><a href="img/panel_team.png"><img src="img/panel_team.png" alt="Podgląd okna: zakładka Team z listą członków i zapraszaniem" width="1920" height="788" loading="lazy"></a><figcaption>Podgląd okna: Team widziany przez lidera (przykładowe dane).</figcaption></figure>
+<div class="uklad2">
+<div>
+<h3>Założenie albo dołączenie</h3>
+<ol class="kroki">
+<li>Wpisz nazwę (3-24 znaki) i tag (2-5 znaków). Oba muszą być unikalne na serwerze.</li>
+<li>Kliknij <b>Załóż team</b> - zostajesz liderem.</li>
+<li>Albo przyjmij zaproszenie od lidera innego teamu. Zaproszenie jest ważne 10 minut.</li>
+</ol>
+<h3>Lider i członkowie</h3>
+<ul>
+<li>Lider zaprasza graczy online bez teamu, wyrzuca (2x) i przekazuje lidera (2x).</li>
+<li>Każdy może <b>Opuść team (2x)</b>. Gdy wyjdzie lider, liderem zostaje kolejny członek. Gdy wyjdzie ostatni, team znika.</li>
+<li>Możesz być tylko w jednym teamie.</li>
+<li>Liczba miejsc zależy od poziomu teamu: <b>4 / 5 / 6 / 7 / 8</b> osób na poziomach 1-5. Team ponad limit nikogo nie traci, tylko nie przyjmie nowych.</li>
+</ul>
+</div>
+<div>
+<h3>Co daje team</h3>
+<ul>
+<li>Widzicie się na mapie (zielone kropki z nickami) i na kompasie.</li>
+<li>Wspólne znaczniki na mapie.</li>
+<li>Wspólne PD, poziom i zadania w Jednostce.</li>
+<li>Baza (flaga teamu), stoły craftingu i domki.</li>
+<li>Pojazdy teamu - znacznik nad pojazdem i na mapie.</li>
+<li>Czat pod Enter tylko dla Was.</li>
+</ul>
+<div class="uwaga"><p><b>Rozwiąż team (2x)</b> jest nieodwracalne. Razem z teamem przepada baza: drzwi domków przestają być zamknięte, a domki znikają po 3 dniach bez nowej flagi.</p></div>
+</div>
+</div>
+</div>
+</section>
+
+<section class="karta" id="zadania">
+<h2>Zadania</h2>
+<div class="tresc">
+<figure class="podglad"><a href="img/panel_zadania.png"><img src="img/panel_zadania.png" alt="Podgląd okna: zakładka Zadania z trwającym oczyszczaniem i PD teamu" width="1920" height="950" loading="lazy"></a><figcaption>Podgląd okna: Zadania - trwa oczyszczanie terenu (przykładowe dane).</figcaption></figure>
+<ul>
+<li>Środek: Twoje zadanie - stan, pasek postępu, cel, miejsce i kierunek, drużyna, nagroda, czas do przepadnięcia i <b>Twój czas na miejscu</b>.</li>
+<li><b>Zaznacz na mapie i kompasie</b> - znacznik zadania na mapie i na kompasie.</li>
+<li><b>Porzuć zadanie (2x)</b> - porzucone zadanie nie daje zapłaty. Gdy skrzynia czeka na odbiór, tego przycisku nie ma.</li>
+<li>Prawa kolumna: PD teamu, pasek do następnego poziomu i tabela poziomów zadań.</li>
+</ul>
+<p>Jak działają zadania, nagrody i PD: <a href="jednostka.html">Jednostka i zadania</a>.</p>
+</div>
+</section>
+
+<section class="karta" id="ustawki">
+<h2>Ustawki</h2>
+<div class="tresc">
+<figure class="podglad"><a href="img/panel_ustawki.png"><img src="img/panel_ustawki.png" alt="Podgląd okna: lobby ustawek z listą pokoi i ustawieniami nowego pokoju" width="1920" height="1027" loading="lazy"></a><figcaption>Podgląd okna: Ustawki, karta „Lobby” (przykładowe pokoje i wyniki).</figcaption></figure>
+<p>Dwie karty u góry: <b>Lobby</b> (pokoje, zaproszenia, nowy pokój) i <b>Ranking</b>. Po prawej Twoje wyniki i ostatnie mecze. Przycisk <b>Muzyka</b> zmienia głośność muzyki w pokoju tylko u Ciebie.</p>
+<p>Zasady meczów: <a href="ustawki.html">Ustawki</a>.</p>
+</div>
+</section>
+
+<section class="karta" id="terytorium">
+<h2>Terytorium</h2>
+<div class="tresc">
+<figure class="podglad"><a href="img/panel_terytorium.png"><img src="img/panel_terytorium.png" alt="Podgląd okna: zakładka Terytorium ze stanem bazy, ustawieniami i dziennikiem" width="1920" height="842" loading="lazy"></a><figcaption>Podgląd okna: Terytorium widziane przez lidera (przykładowe dane).</figcaption></figure>
+<div class="uklad2">
+<div>
+<ul>
+<li><b>Stan bazy</b>: poziom terenu i jego promień, ile domków możecie mieć, liczniki pojemników, namiotów i członków.</li>
+<li><b>Ubezpieczenie</b> - ile zostało (liczy się co sekundę).</li>
+<li><b>Flaga</b> - na ile jest wciągnięta i za ile dni sama opadnie.</li>
+<li><b>Dziennik bazy</b> - wejścia obcych na teren, strzały w bazę i w Wasze auta w bazie, zablokowane próby, ruchy flagi. Dziennik nie pokazuje, kto to był.</li>
+</ul>
+</div>
+<div>
+<h3>Ustawienia bazy (zmienia lider)</h3>
+<ul>
+<li><b>Alarm w grze - wejścia obcych</b>: TAK / NIE.</li>
+<li><b>Discord teamu</b>: lider może wkleić link webhooka z kanału Waszego Discorda (link zaczyna się od discord.com/api/webhooks). Przycisk <b>Test</b> wysyła próbę, potem <b>Zapisz</b>.</li>
+<li>Co wysyłać na Discorda: wejścia obcych, ataki i próby, flaga i baza.</li>
+</ul>
+</div>
+</div>
+<p>Wszystko o bazie: <a href="baza.html">Baza</a>.</p>
+</div>
+</section>
+
+<section class="karta" id="zgloszenie">
+<h2>Zgłoszenie (F10)</h2>
+<div class="tresc">
+<figure class="podglad"><a href="img/panel_zgloszenie.png"><img src="img/panel_zgloszenie.png" alt="Podgląd okna: rozmowa z BIG ADMIN w zgłoszeniu" width="1920" height="501" loading="lazy"></a><figcaption>Podgląd okna: Zgłoszenie (F10) w trakcie rozmowy (przykładowa rozmowa).</figcaption></figure>
+<p>Klawisz <kbd>F10</kbd> otwiera panel od razu na tej zakładce. Najpierw odpowiadasz na kilka krótkich pytań, potem rozmawiasz z BIG ADMIN. Jak to działa: <a href="pomoc.html#f10">Pomoc</a>.</p>
+</div>
+</section>
+
+<section class="karta" id="ustawienia">
+<h2>Ustawienia ekranu i tryb streamera</h2>
+<div class="tresc">
+<figure class="podglad"><a href="img/panel_ustawienia.png"><img src="img/panel_ustawienia.png" alt="Podgląd okna: Ustawienia z przełącznikami elementów ekranu" width="1920" height="811" loading="lazy"></a><figcaption>Podgląd okna: Ustawienia.</figcaption></figure>
+<div class="uklad2">
+<div>
+<h3>Na ekranie (każde osobno)</h3>
+<ul>
+<li>Procenty nad ikonami stanu</li>
+<li>Kompas</li>
+<li>Gracze teamu na kompasie</li>
+<li>Znaczniki aut teamu</li>
+<li>PvP / PvE i wiadomości w rogu ekranu</li>
+<li>Zadanie z jednostki</li>
+<li>Nicki nad głowami w jednostce</li>
+</ul>
+</div>
+<div>
+<h3>Tryb streamera i czysty ekran</h3>
+<ul>
+<li><b>Tryb streamera</b> chowa kompas, procenty, znaczniki i resztę elementów NekrLab. Powiadomienia zostają.</li>
+<li><b>Czysty ekran</b> działa jak tryb streamera, a do tego chowa HUD gry: paski stanu, szybki pasek i licznik auta.</li>
+</ul>
+<p>Ustawienia zapisują się na Twoim komputerze i działają od razu.</p>
+</div>
+</div>
+</div>
+</section>
+
+<section class="karta" id="poradnik">
+<h2>Poradnik w grze</h2>
+<div class="tresc">
+<figure class="podglad"><a href="img/panel_poradnik.png"><img src="img/panel_poradnik.png" alt="Podgląd okna: Poradnik z kartami Jak grać na NekrLab i Crafting - podstawy" width="1920" height="771" loading="lazy"></a><figcaption>Podgląd okna: Poradnik - dwie karty z zasadami w skrócie.</figcaption></figure>
+<p>Dwie karty: <b>Jak grać na NekrLab</b> i <b>Crafting - podstawy</b>. To samo, tylko dokładniej, opisuje ten poradnik.</p>
+</div>
+</section>
+
+<section class="karta" id="ekran">
+<h2>Co widzisz na ekranie</h2>
+<div class="tresc">
+<figure class="rysunek">
+<svg viewBox="0 0 800 450" role="img" aria-labelledby="hud-t">
+<title id="hud-t">Schemat ekranu gry z elementami NekrLab: odznaka PvP lub PvE, dymek czatu i koperta, kompas, licznik zadania, znacznik auta teamu, nick w Jednostce, licznik auta i ikony stanu z procentami</title>
+<g font-family="Segoe UI, system-ui, sans-serif">
+<rect x="0" y="0" width="800" height="450" fill="#3a403a"/>
+<rect x="0" y="330" width="800" height="120" fill="#343a33"/>
+<!-- 1-2: odznaka, dymek, koperta -->
+<image href="img/ikony/pve.png" x="14" y="12" width="30" height="30"/>
+<text x="50" y="34" fill="#4caf50" font-size="18" font-weight="600">PvE</text>
+<line x1="90" y1="16" x2="90" y2="40" stroke="#8f9199"/>
+<image href="img/ikony/czat.png" x="98" y="15" width="24" height="24"/>
+<text x="125" y="33" fill="#f7f7fa" font-size="14">2</text>
+<line x1="140" y1="16" x2="140" y2="40" stroke="#8f9199"/>
+<image href="img/ikony/koperta.png" x="148" y="15" width="24" height="24"/>
+<text x="175" y="33" fill="#f7f7fa" font-size="14">1</text>
+<text x="14" y="62" fill="#e0e3e6" font-size="12">Strefa PvE: Jednostka wojskowa</text>
+<!-- 3: kompas -->
+<line x1="250" y1="34" x2="550" y2="34" stroke="#8f9199" stroke-width="1"/>
+<g fill="#a2a5ac" font-size="13" text-anchor="middle">
+<text x="280" y="28">NW</text><text x="520" y="28">NE</text>
+</g>
+<text x="400" y="28" fill="#f7f7fa" font-size="16" font-weight="600" text-anchor="middle">N</text>
+<line x1="400" y1="34" x2="400" y2="44" stroke="#9bb6dd" stroke-width="2"/>
+<text x="342" y="52" fill="#9bb6dd" font-size="12" text-anchor="middle">Ola</text>
+<image href="img/ikony/znak_pinezka.png" x="455" y="12" width="18" height="18"/>
+<!-- 4: licznik zadania -->
+<rect x="596" y="12" width="190" height="52" fill="#25262a" stroke="#4d4f54"/>
+<text x="606" y="32" fill="#a2a5ac" font-size="12">Oczyszczanie: Nidek</text>
+<text x="606" y="54" fill="#f7f7fa" font-size="16">Zabici: 28 / 60</text>
+<!-- 5: znacznik auta -->
+<image href="img/ikony/znak_auto.png" x="503" y="190" width="26" height="26"/>
+<text x="516" y="232" fill="#9bb6dd" font-size="13" text-anchor="middle">Olga  35 m</text>
+<path d="M472 282 V266 H486 L497 252 H535 L547 266 H562 V282 Z" fill="#2b2d2f" stroke="#8f9199"/>
+<circle cx="491" cy="284" r="7" fill="#25262a" stroke="#8f9199"/>
+<circle cx="543" cy="284" r="7" fill="#25262a" stroke="#8f9199"/>
+<!-- 6: nick w Jednostce -->
+<text x="250" y="210" fill="#f7f7fa" font-size="13" text-anchor="middle">Marek</text>
+<circle cx="250" cy="228" r="7" fill="#8f9199"/>
+<rect x="244" y="236" width="12" height="34" fill="#8f9199"/>
+<!-- 7: licznik auta -->
+<image href="img/hud_licznik.png" x="250" y="338" width="210" height="109"/>
+<!-- 8: stan postaci -->
+<g font-size="13" fill="#f7f7fa" text-anchor="middle">
+<text x="610" y="398">100%</text><text x="652" y="398">92%</text><text x="694" y="398">76%</text><text x="736" y="398">64%</text>
+</g>
+<image href="img/ikony/zdrowie.png" x="596" y="404" width="28" height="28"/>
+<image href="img/ikony/krew.png" x="638" y="404" width="28" height="28"/>
+<image href="img/ikony/woda.png" x="680" y="404" width="28" height="28"/>
+<image href="img/ikony/jedzenie.png" x="722" y="404" width="28" height="28"/>
+<!-- numerki -->
+<g font-size="15" font-weight="600" text-anchor="middle">
+<circle cx="60" cy="86" r="13" fill="#4a6ea1"/><text x="60" y="91" fill="#f7f7fa">1</text>
+<circle cx="200" cy="28" r="13" fill="#4a6ea1"/><text x="200" y="33" fill="#f7f7fa">2</text>
+<circle cx="574" cy="34" r="13" fill="#4a6ea1"/><text x="574" y="39" fill="#f7f7fa">3</text>
+<circle cx="690" cy="86" r="13" fill="#4a6ea1"/><text x="690" y="91" fill="#f7f7fa">4</text>
+<circle cx="552" cy="203" r="13" fill="#4a6ea1"/><text x="552" y="208" fill="#f7f7fa">5</text>
+<circle cx="214" cy="204" r="13" fill="#4a6ea1"/><text x="214" y="209" fill="#f7f7fa">6</text>
+<circle cx="230" cy="392" r="13" fill="#4a6ea1"/><text x="230" y="397" fill="#f7f7fa">7</text>
+<circle cx="574" cy="392" r="13" fill="#4a6ea1"/><text x="574" y="397" fill="#f7f7fa">8</text>
+</g>
+</g>
+</svg>
+<figcaption>Schemat ekranu (nie zrzut z gry): gdzie są elementy NekrLab. Numery opisuje lista poniżej.</figcaption>
+</figure>
+<ol>
+<li><b>Odznaka trybu</b> w lewym górnym rogu: <img class="ikona" src="img/ikony/pve.png" alt="">zielona tarcza = <span class="pve">PvE</span>, <img class="ikona" src="img/ikony/pvp.png" alt="">czerwone miecze = <span class="pvp">PvP</span>. Po wyjściu ze strefy PvP odznaka odlicza sekundy, przez które jeszcze możesz być ranny. Pod odznaką pojawiają się krótkie komunikaty, np. o wejściu do strefy.</li>
+<li><b>Dymek czatu i koperta</b>: <img class="ikona" src="img/ikony/czat.png" alt="">niebieski dymek = nowe na czacie globalnym, <img class="ikona" src="img/ikony/czat_priv.png" alt="">czerwony = wiadomość prywatna. <img class="ikona" src="img/ikony/koperta_szara.png" alt="">szara koperta = Twoje zgłoszenie F10 trwa, <img class="ikona" src="img/ikony/koperta.png" alt="">niebieska z liczbą = nowa odpowiedź. Bez zgłoszenia koperty nie ma.</li>
+<li><b>Kompas</b> u góry: kierunki, Twoje znaczniki, gracze teamu i cel zadania.</li>
+<li><b>Licznik zadania</b> w prawym górnym rogu - np. zabici zarażeni. W konwoju pod licznikiem jest pasek pancerza ciężarówki.</li>
+<li><b>Znacznik auta teamu</b>: niebieska ikona z nazwą i odległością. Znika, gdy siedzisz w aucie albo stoisz bliżej niż 4 m.</li>
+<li><b>Nicki w Jednostce</b>: w strefie posterunku nad graczami widać nicki (do 40 m).</li>
+<li><b>Licznik auta</b> (gdy prowadzisz): obrotomierz, prędkość, bieg, paliwo, płyn chłodzący i kontrolki. Więcej: <a href="pojazdy.html#jazda">Pojazdy</a>.</li>
+<li><b>Stan postaci</b> w prawym dolnym rogu: nad ikonami zdrowia, krwi, wody i jedzenia są procenty. Kolor jak ikona: biały, żółty, czerwony.</li>
+</ol>
+<p>Każdy z tych elementów wyłączysz w <a href="#ustawienia">Ustawieniach</a>.</p>
+</div>
+</section>
+</main>
+<footer class="stan">
+<div class="stan-in"><span>Panel gracza (M / F9)</span><span>Pełny cennik craftingu: <a href="https://claude.ai/artifact/EVUGrfgpFymAyGLkpDB3eV">strona cennika (online)</a></span><span>NekrLab · Livonia · stan na 20.12.2026</span></div>
+</footer>
+</body>
+</html>

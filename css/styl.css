@@ -1,0 +1,215 @@
+/* NekrLab - poradnik gracza. Styl jak okna NekrLab w grze: plasko, szaro, ramki 1 px wokol sekcji,
+   waskie menu u gory, pasek stanu na dole, jeden stonowany niebieski akcent, czerwien tylko dla ostrzezen.
+   Bez gradientow, cieni i animacji. Czcionki systemowe, wszystko dziala offline. */
+
+:root {
+  --tlo: #2b2d2f;          /* tlo okna */
+  --menu: #242528;         /* waskie menu i pasek stanu */
+  --karta: #25262a;        /* wpuszczone pola: karty, listy */
+  --pole: #303236;         /* pole wewnatrz karty */
+  --ramka: #4d4f54;        /* ramki 1 px */
+  --ramka-slaba: #3b3d41;
+  --przycisk: #45474c;
+  --zakladka: #3a3d42;     /* aktywna zakladka */
+  --akcent: #4a6ea1;       /* zaznaczenie, aktywne */
+  --akcent-jasny: #9bb6dd; /* linki, wyroznienia na ciemnym tle */
+  --czerwien: #6b4240;     /* akcje nieodwracalne */
+  --czerwien-tekst: #eba29c;
+  --tekst: #e0e3e6;
+  --jasny: #f7f7fa;
+  --przygaszony: #a2a5ac;
+  --pve: #4caf50;
+  --pvp: #e05050;
+  --pisz: "Segoe UI", system-ui, -apple-system, "Helvetica Neue", Roboto, Arial, sans-serif;
+  color-scheme: dark;
+}
+
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body {
+  margin: 0;
+  background: var(--tlo);
+  color: var(--tekst);
+  font: 16px/1.6 var(--pisz);
+  overflow-wrap: break-word;
+}
+img, svg { max-width: 100%; }
+a { color: var(--akcent-jasny); text-underline-offset: 2px; }
+a:hover { color: var(--jasny); }
+a:focus-visible, button:focus-visible { outline: 2px solid var(--akcent-jasny); outline-offset: 2px; }
+h1, h2, h3, h4 { color: var(--jasny); font-weight: 600; line-height: 1.25; margin: 0; }
+h1 { font-size: 28px; }
+h2 { font-size: 20px; }
+h3 { font-size: 17px; margin: 18px 0 6px; }
+h4 { font-size: 15px; margin: 12px 0 4px; }
+p { margin: 0 0 10px; }
+ul, ol { margin: 0 0 12px; padding-left: 22px; }
+li { margin: 3px 0; }
+strong, b { color: var(--jasny); font-weight: 600; }
+small, .male { font-size: 14px; color: var(--przygaszony); }
+kbd {
+  display: inline-block;
+  min-width: 1.6em;
+  padding: 0 6px;
+  border: 1px solid var(--ramka);
+  background: var(--przycisk);
+  color: var(--jasny);
+  font: 600 13px/1.6 var(--pisz);
+  text-align: center;
+}
+
+/* ------------------------------------------------------------------ gorne menu (jak pasek zakladek panelu) */
+.gora { background: var(--menu); border-bottom: 1px solid var(--ramka); }
+.gora-in {
+  max-width: 1240px;
+  margin: 0 auto;
+  padding: 0 16px;
+  display: flex;
+  align-items: center;
+  gap: 18px;
+}
+.logo { display: block; flex: 0 0 auto; padding: 6px 0; }
+.logo img { display: block; height: 34px; width: auto; }
+.menu { display: flex; flex-wrap: wrap; gap: 0; min-width: 0; }
+.menu a {
+  display: block;
+  padding: 9px 11px 7px;
+  color: var(--tekst);
+  text-decoration: none;
+  font-size: 14px;
+  border-bottom: 2px solid transparent;
+  white-space: nowrap;
+}
+.menu a:hover { background: var(--zakladka); color: var(--jasny); }
+.menu a[aria-current="page"] { background: var(--zakladka); color: var(--jasny); border-bottom-color: var(--akcent); }
+
+/* ------------------------------------------------------------------ strona */
+.strona { max-width: 1240px; margin: 0 auto; padding: 20px 16px 28px; }
+.naglowek { padding: 6px 0 16px; border-bottom: 1px solid var(--ramka-slaba); margin-bottom: 18px; }
+.naglowek .pod { color: var(--przygaszony); font-size: 17px; margin: 8px 0 0; max-width: 80ch; }
+.naglowek .sciezka { font-size: 13px; color: var(--przygaszony); margin: 0 0 6px; text-transform: uppercase; letter-spacing: .04em; }
+
+/* spis tresci strony */
+.spis { border: 1px solid var(--ramka); background: var(--karta); padding: 10px 14px; margin-bottom: 18px; }
+.spis b { font-size: 13px; color: var(--przygaszony); font-weight: 400; text-transform: uppercase; letter-spacing: .04em; margin-right: 8px; }
+.spis a { display: inline-block; margin: 2px 12px 2px 0; font-size: 15px; }
+
+/* karta = sekcja z tytulem i linia pod nim (jak "O serwerze i zasady" w panelu) */
+.karta { border: 1px solid var(--ramka); background: var(--karta); margin: 0 0 18px; scroll-margin-top: 12px; }
+.karta > h2 { padding: 11px 16px 10px; border-bottom: 1px solid var(--ramka); background: var(--menu); }
+.karta > .tresc { padding: 14px 16px 6px; }
+.tresc > :last-child { margin-bottom: 10px; }
+.tresc p, .tresc li { max-width: 86ch; }
+
+/* uklady */
+.uklad2 { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 18px; align-items: start; }
+.uklad2 > * { min-width: 0; }
+.uklad2 > div > h3:first-child, .uklad2 > h3:first-child { margin-top: 0; }
+.siatka { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 12px; margin: 4px 0 14px; }
+.siatka > * { min-width: 0; }
+.pudlo { border: 1px solid var(--ramka); background: var(--pole); padding: 10px 12px 4px; }
+.pudlo h3, .pudlo h4 { margin-top: 0; }
+.pudlo p, .pudlo li { font-size: 15px; }
+
+/* kafle z liczbami (jak kafelki na stronie glownej panelu) */
+.kafle { display: grid; grid-template-columns: repeat(auto-fill, minmax(175px, 1fr)); gap: 10px; margin: 0 0 18px; }
+.kafel { border: 1px solid var(--ramka); background: var(--karta); padding: 10px 14px 12px; min-width: 0; }
+.kafel span { display: block; font-size: 13px; color: var(--przygaszony); }
+.kafel strong { display: block; font-size: 22px; font-weight: 500; margin: 4px 0 2px; }
+.kafel small { display: block; font-size: 13px; }
+
+/* ramki: dlaczego / wskazowka / uwaga */
+.dlaczego, .wskazowka, .uwaga { border: 1px solid var(--ramka); border-left: 3px solid var(--akcent); background: var(--pole); padding: 9px 12px 4px; margin: 4px 0 14px; }
+.dlaczego::before, .wskazowka::before, .uwaga::before { display: block; font-size: 12px; text-transform: uppercase; letter-spacing: .05em; color: var(--akcent-jasny); margin-bottom: 2px; }
+.dlaczego::before { content: "Dlaczego tak?"; }
+.wskazowka { border-left-color: var(--przycisk); }
+.wskazowka::before { content: "Wskazówka"; color: var(--przygaszony); }
+.uwaga { border-color: var(--czerwien); border-left-color: #a05a55; }
+.uwaga::before { content: "Uwaga"; color: var(--czerwien-tekst); }
+.dlaczego p, .wskazowka p, .uwaga p { margin-bottom: 6px; }
+
+/* kroki */
+ol.kroki { counter-reset: krok; list-style: none; padding-left: 0; }
+ol.kroki > li { counter-increment: krok; position: relative; padding: 3px 0 3px 38px; margin: 4px 0; }
+ol.kroki > li::before {
+  content: counter(krok);
+  position: absolute; left: 0; top: 4px;
+  width: 26px; height: 26px; line-height: 24px;
+  border: 1px solid var(--akcent); background: var(--zakladka);
+  color: var(--jasny); font-size: 13px; text-align: center;
+}
+
+/* tabele */
+.tabela { overflow-x: auto; margin: 4px 0 14px; border: 1px solid var(--ramka); }
+table { border-collapse: collapse; width: 100%; font-size: 15px; }
+th, td { border-bottom: 1px solid var(--ramka-slaba); padding: 7px 10px; text-align: left; vertical-align: top; }
+th { background: var(--menu); color: var(--przygaszony); font-weight: 600; font-size: 13px; }
+tr:last-child td { border-bottom: 0; }
+td + td, th + th { border-left: 1px solid var(--ramka-slaba); }
+.num { text-align: right; font-variant-numeric: tabular-nums; white-space: nowrap; }
+.poz { display: inline-block; min-width: 22px; padding: 0 5px; border: 1px solid var(--ramka); background: var(--zakladka); text-align: center; color: var(--jasny); font-size: 13px; }
+
+/* znaczki PvP / PvE i ikony */
+.pve, .pvp { font-weight: 600; }
+.pve { color: var(--pve); }
+.pvp { color: var(--pvp); }
+.znak { display: inline-block; padding: 0 7px; border: 1px solid currentColor; font-size: 13px; font-weight: 600; line-height: 1.6; }
+.ikona { width: 24px; height: 24px; vertical-align: -6px; margin-right: 4px; }
+.legenda { list-style: none; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(250px, 1fr)); gap: 6px 16px; }
+.legenda li { display: flex; gap: 8px; align-items: flex-start; margin: 0; font-size: 15px; }
+.legenda img { width: 26px; height: 26px; flex: 0 0 26px; }
+
+/* podglady okien */
+figure { margin: 4px 0 16px; }
+.podglad { border: 1px solid var(--ramka); background: var(--menu); }
+.podglad a { display: block; }
+.podglad img { display: block; width: 100%; height: auto; }
+.podglad figcaption { padding: 6px 10px; font-size: 14px; color: var(--przygaszony); border-top: 1px solid var(--ramka); }
+.podglad.waski { max-width: 760px; }
+
+/* rysunki SVG */
+.rysunek { border: 1px solid var(--ramka); background: var(--pole); padding: 10px; }
+.rysunek svg { display: block; width: 100%; height: auto; }
+.rysunek figcaption { margin-top: 8px; font-size: 14px; color: var(--przygaszony); }
+.svg-n { display: none !important; }
+
+/* lista dzialow na stronie startowej */
+.dzialy { display: grid; grid-template-columns: repeat(auto-fill, minmax(230px, 1fr)); gap: 10px; }
+.dzial { display: block; border: 1px solid var(--ramka); background: var(--pole); padding: 10px 12px; text-decoration: none; color: var(--tekst); }
+.dzial:hover { border-color: var(--akcent); color: var(--tekst); }
+.dzial b { display: block; color: var(--akcent-jasny); font-size: 16px; margin-bottom: 2px; }
+.dzial span { font-size: 14px; color: var(--przygaszony); }
+
+/* FAQ */
+.pytanie { border-top: 1px solid var(--ramka-slaba); padding: 10px 0 2px; }
+.pytanie:first-child { border-top: 0; padding-top: 2px; }
+.pytanie h3 { margin: 0 0 4px; font-size: 16px; }
+
+/* pasek stanu na dole (jak w panelu) */
+.stan { background: var(--menu); border-top: 1px solid var(--ramka); font-size: 13px; color: var(--przygaszony); }
+.stan-in { max-width: 1240px; margin: 0 auto; padding: 7px 16px; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 4px 18px; }
+
+/* ------------------------------------------------------------------ telefon */
+@media (max-width: 860px) {
+  .uklad2 { grid-template-columns: minmax(0, 1fr); }
+  .gora-in { flex-wrap: wrap; gap: 0 12px; }
+  .logo img { height: 30px; }
+}
+@media (max-width: 640px) {
+  body { font-size: 15px; }
+  h1 { font-size: 23px; }
+  h2 { font-size: 18px; }
+  .strona { padding: 14px 12px 22px; }
+  .gora-in { padding: 0 12px; }
+  .menu a { padding: 7px 8px 5px; font-size: 13.5px; }
+  .karta > h2 { padding: 9px 12px; }
+  .karta > .tresc { padding: 12px 12px 4px; }
+  table { font-size: 14px; }
+  th, td { padding: 6px 7px; }
+  .kafle { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .kafel strong { font-size: 19px; }
+  .svg-w { display: none !important; }
+  .svg-n { display: block !important; }
+  .naglowek .pod { font-size: 15.5px; }
+  .stan-in { padding: 7px 12px; }
+}

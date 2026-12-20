@@ -1,0 +1,164 @@
+<!doctype html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PvP i PvE - poradnik NekrLab</title>
+<meta name="description" content="Dni PvP i PvE, strefy, zasady walki i co zmienia dzień PvP.">
+<link rel="icon" type="image/png" href="img/ikona.png">
+<link rel="stylesheet" href="css/styl.css">
+</head>
+<body>
+<header class="gora">
+<div class="gora-in">
+<a class="logo" href="index.html" title="Poradnik NekrLab - start"><img src="img/logo_napis.png" alt="NekrLab" width="900" height="274"></a>
+<nav class="menu" aria-label="Działy poradnika">
+<a href="index.html">Start</a>
+<a href="panel.html">Panel gracza</a>
+<a href="jednostka.html">Jednostka i zadania</a>
+<a href="crafting.html">Crafting</a>
+<a href="baza.html">Baza</a>
+<a href="pojazdy.html">Pojazdy</a>
+<a href="pvp.html" aria-current="page">PvP / PvE</a>
+<a href="ustawki.html">Ustawki</a>
+<a href="swiat.html">Świat</a>
+<a href="pomoc.html">Pomoc</a>
+<a href="faq.html">FAQ</a>
+</nav>
+</div>
+</header>
+<main class="strona">
+<div class="naglowek">
+<p class="sciezka">Poradnik gracza</p>
+<h1>PvP i PvE</h1>
+<p class="pod">Tryb gry zależy od dnia. W dzień <span class="pvp">PvP</span> gracze walczą ze sobą i bazy bez ubezpieczenia są do zdobycia, w dzień <span class="pve">PvE</span> gracze nie ranią graczy. Jednostka wojskowa jest zawsze strefą PvE.</p>
+</div>
+
+<nav class="spis" aria-label="Na tej stronie"><b>Na tej stronie</b>
+<a href="#dni">Dni</a><a href="#roznice">Co zmienia dzień</a><a href="#strefy">Strefy</a><a href="#przejscia">Wejście i wyjście z PvP</a>
+</nav>
+
+<section class="karta" id="dni">
+<h2>Dni PvP i PvE</h2>
+<div class="tresc">
+<figure class="rysunek">
+<svg class="svg-w" viewBox="0 0 980 300" role="img" aria-labelledby="ty1-t">
+<title id="ty1-t">Przykładowy tydzień: dni PvP i PvE na zmianę</title>
+<g font-family="Segoe UI, system-ui, sans-serif">
+<g text-anchor="middle">
+<rect x="10" y="10" width="128" height="34" fill="#242528" stroke="#4d4f54"/><text x="74" y="33" fill="#e0e3e6" font-size="15">pon</text>
+<rect x="10" y="44" width="128" height="104" fill="#25262a" stroke="#e05050"/><image href="img/ikony/pvp.png" x="54" y="54" width="40" height="40"/><text x="74" y="128" fill="#e05050" font-size="22" font-weight="600">PvP</text>
+<rect x="146" y="10" width="128" height="34" fill="#242528" stroke="#4d4f54"/><text x="210" y="33" fill="#e0e3e6" font-size="15">wt</text>
+<rect x="146" y="44" width="128" height="104" fill="#25262a" stroke="#4caf50"/><image href="img/ikony/pve.png" x="190" y="54" width="40" height="40"/><text x="210" y="128" fill="#4caf50" font-size="22" font-weight="600">PvE</text>
+<rect x="282" y="10" width="128" height="34" fill="#242528" stroke="#4d4f54"/><text x="346" y="33" fill="#e0e3e6" font-size="15">śr</text>
+<rect x="282" y="44" width="128" height="104" fill="#25262a" stroke="#e05050"/><image href="img/ikony/pvp.png" x="326" y="54" width="40" height="40"/><text x="346" y="128" fill="#e05050" font-size="22" font-weight="600">PvP</text>
+<rect x="418" y="10" width="128" height="34" fill="#242528" stroke="#4d4f54"/><text x="482" y="33" fill="#e0e3e6" font-size="15">czw</text>
+<rect x="418" y="44" width="128" height="104" fill="#25262a" stroke="#4caf50"/><image href="img/ikony/pve.png" x="462" y="54" width="40" height="40"/><text x="482" y="128" fill="#4caf50" font-size="22" font-weight="600">PvE</text>
+<rect x="554" y="10" width="128" height="34" fill="#242528" stroke="#4d4f54"/><text x="618" y="33" fill="#e0e3e6" font-size="15">pt</text>
+<rect x="554" y="44" width="128" height="104" fill="#25262a" stroke="#e05050"/><image href="img/ikony/pvp.png" x="598" y="54" width="40" height="40"/><text x="618" y="128" fill="#e05050" font-size="22" font-weight="600">PvP</text>
+<rect x="690" y="10" width="128" height="34" fill="#242528" stroke="#4d4f54"/><text x="754" y="33" fill="#e0e3e6" font-size="15">sob</text>
+<rect x="690" y="44" width="128" height="104" fill="#25262a" stroke="#4caf50"/><image href="img/ikony/pve.png" x="734" y="54" width="40" height="40"/><text x="754" y="128" fill="#4caf50" font-size="22" font-weight="600">PvE</text>
+<rect x="826" y="10" width="128" height="34" fill="#242528" stroke="#4d4f54"/><text x="890" y="33" fill="#e0e3e6" font-size="15">nd</text>
+<rect x="826" y="44" width="128" height="104" fill="#25262a" stroke="#e05050"/><image href="img/ikony/pvp.png" x="870" y="54" width="40" height="40"/><text x="890" y="128" fill="#e05050" font-size="22" font-weight="600">PvP</text>
+</g>
+<rect x="10" y="168" width="470" height="112" fill="#25262a" stroke="#e05050"/>
+<text x="24" y="194" fill="#e05050" font-size="16" font-weight="600">Dzień PvP</text>
+<text x="24" y="218" fill="#e0e3e6" font-size="14">walka gracz na gracza poza strefami PvE</text>
+<text x="24" y="240" fill="#e0e3e6" font-size="14">rajdy na bazy bez ubezpieczenia (przez drzwi)</text>
+<text x="24" y="262" fill="#e0e3e6" font-size="14">konwój u kpr. Lisa, zadania x1,5 PD</text>
+<rect x="500" y="168" width="470" height="112" fill="#25262a" stroke="#4caf50"/>
+<text x="514" y="194" fill="#4caf50" font-size="16" font-weight="600">Dzień PvE</text>
+<text x="514" y="218" fill="#e0e3e6" font-size="14">gracze nie ranią graczy (także autem)</text>
+<text x="514" y="240" fill="#e0e3e6" font-size="14">wszystkie bazy chronione, bez rajdów</text>
+<text x="514" y="262" fill="#e0e3e6" font-size="14">zwykłe zadania, bez konwoju</text>
+</g>
+</svg>
+<svg class="svg-n" viewBox="0 0 360 560" role="img" aria-labelledby="ty2-t">
+<title id="ty2-t">Przykładowy tydzień: dni PvP i PvE na zmianę</title>
+<g font-family="Segoe UI, system-ui, sans-serif" font-size="18">
+<rect x="10" y="8" width="340" height="44" fill="#25262a" stroke="#e05050"/><text x="24" y="37" fill="#e0e3e6">poniedziałek</text><image href="img/ikony/pvp.png" x="250" y="12" width="36" height="36"/><text x="292" y="37" fill="#e05050" font-weight="600">PvP</text>
+<rect x="10" y="58" width="340" height="44" fill="#25262a" stroke="#4caf50"/><text x="24" y="87" fill="#e0e3e6">wtorek</text><image href="img/ikony/pve.png" x="250" y="62" width="36" height="36"/><text x="292" y="87" fill="#4caf50" font-weight="600">PvE</text>
+<rect x="10" y="108" width="340" height="44" fill="#25262a" stroke="#e05050"/><text x="24" y="137" fill="#e0e3e6">środa</text><image href="img/ikony/pvp.png" x="250" y="112" width="36" height="36"/><text x="292" y="137" fill="#e05050" font-weight="600">PvP</text>
+<rect x="10" y="158" width="340" height="44" fill="#25262a" stroke="#4caf50"/><text x="24" y="187" fill="#e0e3e6">czwartek</text><image href="img/ikony/pve.png" x="250" y="162" width="36" height="36"/><text x="292" y="187" fill="#4caf50" font-weight="600">PvE</text>
+<rect x="10" y="208" width="340" height="44" fill="#25262a" stroke="#e05050"/><text x="24" y="237" fill="#e0e3e6">piątek</text><image href="img/ikony/pvp.png" x="250" y="212" width="36" height="36"/><text x="292" y="237" fill="#e05050" font-weight="600">PvP</text>
+<rect x="10" y="258" width="340" height="44" fill="#25262a" stroke="#4caf50"/><text x="24" y="287" fill="#e0e3e6">sobota</text><image href="img/ikony/pve.png" x="250" y="262" width="36" height="36"/><text x="292" y="287" fill="#4caf50" font-weight="600">PvE</text>
+<rect x="10" y="308" width="340" height="44" fill="#25262a" stroke="#e05050"/><text x="24" y="337" fill="#e0e3e6">niedziela</text><image href="img/ikony/pvp.png" x="250" y="312" width="36" height="36"/><text x="292" y="337" fill="#e05050" font-weight="600">PvP</text>
+<text x="10" y="390" fill="#e05050" font-size="17" font-weight="600">Dzień PvP</text>
+<text x="10" y="414" fill="#e0e3e6" font-size="15">walka gracz na gracza, rajdy na bazy</text>
+<text x="10" y="436" fill="#e0e3e6" font-size="15">bez ubezpieczenia, konwój, x1,5 PD</text>
+<text x="10" y="480" fill="#4caf50" font-size="17" font-weight="600">Dzień PvE</text>
+<text x="10" y="504" fill="#e0e3e6" font-size="15">gracze nie ranią graczy, wszystkie</text>
+<text x="10" y="526" fill="#e0e3e6" font-size="15">bazy chronione, bez konwoju</text>
+</g>
+</svg>
+<figcaption>Rysunek: przykładowy tydzień. Dni idą na zmianę, więc w kolejnym tygodniu układ się przesuwa. Dzisiejszy tryb zawsze sprawdzisz w grze.</figcaption>
+</figure>
+<div class="uklad2">
+<div>
+<ul>
+<li>Harmonogram ustala administracja. Teraz dni idą <b>na zmianę: dzień PvP, dzień PvE</b>.</li>
+<li>Zmiana jest <b>o północy</b> czasu serwera. Wcześniej wszyscy dostają ostrzeżenie (10 minut i minutę przed).</li>
+<li>Dzisiejszy tryb widzisz na odznace w lewym górnym rogu ekranu i na kafelku „Tryb dziś” na stronie głównej panelu (w nawiasie - jaki będzie następny dzień).</li>
+</ul>
+</div>
+<div>
+<div class="dlaczego"><p>Dni na zmianę dają każdemu coś dla siebie: w dzień PvP jest walka, rajdy i konwój z lepszą nagrodą, a w dzień PvE spokojne zbieranie, budowanie i zadania bez strachu o bazę.</p></div>
+</div>
+</div>
+</div>
+</section>
+
+<section class="karta" id="roznice">
+<h2>Co zmienia dzień</h2>
+<div class="tresc">
+<div class="tabela"><table>
+<thead><tr><th></th><th><span class="pve">Dzień PvE</span></th><th><span class="pvp">Dzień PvP</span></th></tr></thead>
+<tbody>
+<tr><td>Gracz rani gracza</td><td>nie (także autem)</td><td>tak, poza strefami PvE</td></tr>
+<tr><td>Rajd na bazę</td><td>na żadną bazę</td><td>tylko na bazę bez ubezpieczenia, przez drzwi</td></tr>
+<tr><td>Konwój (kpr. Lis)</td><td>nie ma</td><td>jest</td></tr>
+<tr><td>Nagroda za zadanie</td><td>zwykła</td><td>×1,5 PD i bogatsza skrzynia</td></tr>
+<tr><td>Wybuchy i pułapki</td><td>nie ranią graczy</td><td>ranią</td></tr>
+<tr><td>Zarażeni i zwierzęta</td><td>ranią</td><td>ranią</td></tr>
+<tr><td>Ustawki</td><td>grają</td><td>grają</td></tr>
+</tbody>
+</table></div>
+<div class="uwaga"><p>Konwój, który trwa o północy, gdy zaczyna się dzień PvE, zostaje odwołany - ciężarówka znika. Lis ostrzega, gdy następny dzień jest PvE.</p></div>
+</div>
+</section>
+
+<section class="karta" id="strefy">
+<h2>Strefy</h2>
+<div class="tresc">
+<ul>
+<li>Strefy to koła na mapie: <span class="pve">zielone = PvE</span>, <span class="pvp">czerwone = PvP</span>. W strefie liczy się jej tryb, a gdy strefy na siebie nachodzą - tryb mniejszej.</li>
+<li><b>Jednostka wojskowa</b> jest zawsze strefą PvE (co najmniej 300 m), w każdy dzień.</li>
+<li><b>Ubezpieczona baza</b>: członkowie teamu mają PvE na swoim terenie (do 120 m od flagi), także w dni PvP. Tej strefy nie widać na mapie - komunikat pod odznaką pokazuje, że jesteś w strefie PvE swojej bazy.</li>
+</ul>
+</div>
+</section>
+
+<section class="karta" id="przejscia">
+<h2>Wejście i wyjście z PvP</h2>
+<div class="tresc">
+<div class="uklad2">
+<div>
+<ul>
+<li>Gracz rani gracza tylko wtedy, gdy <b>obaj</b> są w PvP.</li>
+<li>Po wejściu w PvP (także po zalogowaniu) przez <b>20 s</b> jesteś jeszcze w PvE.</li>
+<li>Po wyjściu z PvP jeszcze przez <b>20 s</b> możesz być ranny. Odznaka odlicza te sekundy.</li>
+<li>Kto strzela do gracza w PvE, dostaje komunikat, że ten gracz jest w PvE i nie ma obrażeń.</li>
+<li>Kajdanki działają tylko między graczami w PvP.</li>
+</ul>
+</div>
+<div class="dlaczego"><p>20 sekund na granicy zamyka dwa triki: nie da się strzelić i od razu uciec za granicę strefy, ani zaatakować kogoś w chwili, gdy dopiero wszedł do gry albo do strefy PvP.</p></div>
+</div>
+<p>Rajdy opisuje <a href="baza.html#rajd">Baza - rajd</a>, konwój - <a href="jednostka.html#rodzaje">Jednostka</a>, a mecze na arenach - <a href="ustawki.html">Ustawki</a>.</p>
+</div>
+</section>
+</main>
+<footer class="stan">
+<div class="stan-in"><span>PvP i PvE</span><span>Pełny cennik craftingu: <a href="https://claude.ai/artifact/EVUGrfgpFymAyGLkpDB3eV">strona cennika (online)</a></span><span>NekrLab · Livonia · stan na 20.12.2026</span></div>
+</footer>
+</body>
+</html>
