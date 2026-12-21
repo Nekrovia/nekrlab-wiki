@@ -35,7 +35,7 @@
 </div>
 
 <nav class="spis" aria-label="Na tej stronie"><b>Na tej stronie</b>
-<a href="#zakladki">Zakładki</a><a href="#strona-glowna">Strona główna</a><a href="#mapa">Mapa i znaczniki</a><a href="#kompas">Kompas</a><a href="#czat">Czat</a><a href="#team">Team</a><a href="#zadania">Zadania</a><a href="#ustawki">Ustawki</a><a href="#terytorium">Terytorium</a><a href="#zgloszenie">Zgłoszenie (F10)</a><a href="#ustawienia">Ustawienia</a><a href="#poradnik">Poradnik</a><a href="#ekran">Na ekranie</a>
+<a href="#zakladki">Zakładki</a><a href="#strona-glowna">Strona główna</a><a href="#mapa">Mapa i znaczniki</a><a href="#kompas">Kompas</a><a href="#czat">Czat</a><a href="#team">Team</a><a href="#zadania">Zadania</a><a href="#nagrody">Nagrody</a><a href="#ustawki">Ustawki</a><a href="#terytorium">Terytorium</a><a href="#zgloszenie">Zgłoszenie (F10)</a><a href="#ustawienia">Ustawienia</a><a href="#poradnik">Poradnik</a><a href="#ekran">Na ekranie</a>
 </nav>
 
 <section class="karta" id="zakladki">
@@ -51,6 +51,7 @@
 <tr><td><a href="#czat">Czat</a></td><td>Czat globalny i rozmowy prywatne.</td></tr>
 <tr><td><a href="#team">Team</a></td><td>Zakładanie teamu, zaproszenia, członkowie, lider.</td></tr>
 <tr><td><a href="#zadania">Zadania</a></td><td>Twoje zadanie z Jednostki, PD teamu i poziomy.</td></tr>
+<tr><td><a href="#nagrody">Nagrody</a></td><td>Nagrody za czas gry: ile zostało do następnej i odbiór skrzyni.</td></tr>
 <tr><td><a href="#ustawki">Ustawki</a></td><td>Mecze DM i TDM: pokoje, zaproszenia, ranking.</td></tr>
 <tr><td><a href="#terytorium">Terytorium</a></td><td>Baza teamu, ubezpieczenie, dziennik bazy, alarmy.</td></tr>
 <tr><td><a href="#zgloszenie">Zgłoszenie (F10)</a></td><td>Pomoc BIG ADMIN.</td></tr>
@@ -222,6 +223,67 @@
 <li>Prawa kolumna: PD teamu, pasek do następnego poziomu i tabela poziomów zadań.</li>
 </ul>
 <p>Jak działają zadania, nagrody i PD: <a href="jednostka.html">Jednostka i zadania</a>.</p>
+</div>
+</section>
+
+<section class="karta" id="nagrody">
+<h2>Nagrody za czas gry</h2>
+<div class="tresc">
+<ul>
+<li>Co <b>10 godzin gry</b> dostajesz skrzynię. Liczy się czas, w którym grasz, a nie stoisz w miejscu.</li>
+<li>Nagroda <b>czeka w panelu</b>, nie przepada. Odbierasz ją przyciskiem <b>Odbierz nagrodę</b>: skrzynia trafia do rąk (albo pod nogi, gdy ręce są zajęte), otwierasz ją tak jak skrzynię za zadanie.</li>
+<li>W skrzyni są rzeczy do przetrwania, narzędzia, ubrania, czasem schemat. <b>Im dłużej grasz, tym lepsza skrzynia.</b></li>
+<li>Z każdą nagrodą rośnie szansa na lepszą broń lub sprzęt (tabela niżej).</li>
+<li>Na <a href="#strona-glowna">stronie głównej</a> widać, ile zostało do następnej nagrody.</li>
+</ul>
+<h3>Co jest w skrzyni</h3>
+<div class="siatka">
+<div class="pudlo">
+<h4>Skrzynia przetrwania</h4>
+<p class="meta"><span class="znak">nagroda 1 i 2</span><span class="znak">schemat: czasem</span></p>
+<ul>
+<li>Bandaże, konserwy, woda.</li>
+<li>Osełka, taśma, zapałki albo zestaw do szycia.</li>
+<li>Narzędzie: młotek, siekierka albo kombinerki ze śrubokrętem.</li>
+<li>Ubranie: kurtka, spodnie albo buty.</li>
+</ul>
+</div>
+<div class="pudlo">
+<h4>Skrzynia weterana</h4>
+<p class="meta"><span class="znak">nagroda 3, 4 i 5</span><span class="znak">schemat: co druga</span></p>
+<ul>
+<li>Więcej bandaży i jedzenia, leki.</li>
+<li>Zestawy naprawcze: do broni, skóry, szycia.</li>
+<li>Lepsze narzędzia: piła, łopata, młotek z gwoździami.</li>
+<li>Buty wojskowe, rękawice, plecak albo worek.</li>
+<li>Trochę amunicji.</li>
+</ul>
+</div>
+<div class="pudlo">
+<h4>Skrzynia starego wyjadacza</h4>
+<p class="meta"><span class="znak">od nagrody 6</span><span class="znak">schemat: zawsze</span></p>
+<ul>
+<li>Dużo zaopatrzenia, morfina i adrenalina.</li>
+<li>Komplet narzędzi: młot, kilof, łopata, wytrych.</li>
+<li>Elektronika: GPS, krótkofalówka, lornetka, baterie.</li>
+<li>Zestawy naprawcze, w tym do opon i elektroniki.</li>
+<li>Dwa rodzaje amunicji.</li>
+</ul>
+</div>
+</div>
+<p>Każda skrzynia ma kilka zestawów, więc dwie takie same nagrody mogą się różnić zawartością.</p>
+<h3>Szansa na lepszą broń lub sprzęt</h3>
+<div class="tabela">
+<table>
+<tr><th>Nagroda</th><th>Po ilu godzinach gry</th><th class="num">Szansa</th></tr>
+<tr><td>1</td><td>10 h</td><td class="num">2%</td></tr>
+<tr><td>2</td><td>20 h</td><td class="num">5%</td></tr>
+<tr><td>3</td><td>30 h</td><td class="num">9%</td></tr>
+<tr><td>4</td><td>40 h</td><td class="num">13%</td></tr>
+<tr><td>5 i dalej</td><td>co kolejne 10 h</td><td class="num">+4% na nagrodę, najwyżej 25%</td></tr>
+</table>
+</div>
+<p>To dodatkowa rzecz w skrzyni: broń albo sprzęt, który normalnie robi się tylko przy stołach.</p>
 </div>
 </section>
 
