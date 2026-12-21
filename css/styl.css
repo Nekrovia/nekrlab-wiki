@@ -110,6 +110,11 @@ kbd {
 .pudlo { border: 1px solid var(--ramka); background: var(--pole); padding: 10px 12px 4px; }
 .pudlo h3, .pudlo h4 { margin-top: 0; }
 .pudlo p, .pudlo li { font-size: 15px; }
+/* schematy: znaczki pod nazwa (stol, uzycia, czestosc) */
+.pudlo .meta { display: flex; flex-wrap: wrap; gap: 6px; margin: 0 0 8px; }
+.pudlo .meta .znak { font-weight: 400; color: var(--przygaszony); border-color: var(--ramka); }
+a.kafel { text-decoration: none; color: var(--tekst); }
+a.kafel:hover { border-color: var(--akcent); }
 
 /* kafle z liczbami (jak kafelki na stronie glownej panelu) */
 .kafle { display: grid; grid-template-columns: repeat(auto-fill, minmax(175px, 1fr)); gap: 10px; margin: 0 0 18px; }
