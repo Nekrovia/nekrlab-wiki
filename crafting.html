@@ -155,7 +155,7 @@
 <tr><td><b>Rusznikarski</b></td><td>rura</td><td>złom, mechanika, proch, elektronika</td><td>amunicja, broń, magazynki, części broni, tłumiki, granaty i ładunki</td></tr>
 <tr><td><b>Optyczny</b></td><td>zestaw naprawczy do elektroniki</td><td>złom, elektronika</td><td>kolimatory, latarki na broń, lunety, dalmierz, noktowizja</td></tr>
 <tr><td><b>Krawiecki</b></td><td>zestaw krawiecki</td><td>tkanina, złom</td><td>odzież myśliwska, mundury, kamizelki, plecaki, hełmy, kamuflaż</td></tr>
-<tr><td><b>Warsztat pojazdów</b></td><td>zestaw naprawczy do opon</td><td>złom, mechanika, elektronika</td><td>motocykl (z kołami i owiewkami), auta, ponton, Humvee, ciężarówka, koła, drzwi, maski, chłodnica, świece</td></tr>
+<tr><td><b>Warsztat pojazdów</b></td><td>zestaw naprawczy do opon</td><td>złom, mechanika</td><td>motocykl (z kołami i owiewkami), auta, ponton, Humvee, ciężarówka, koła, drzwi, maski, chłodnica, świece</td></tr>
 <tr><td><b>Budowlany</b></td><td>zwinięty kabel (przedłużacz)</td><td>drewno, złom, elektronika</td><td>domki, schowki, kłódki, meble, AGD, elektryka domków</td></tr>
 </tbody>
 </table></div>
@@ -239,9 +239,9 @@
 <div class="tabela"><table>
 <thead><tr><th>Punkty</th><th>Przykłady (punkty za sztukę)</th><th>Które stoły</th></tr></thead>
 <tbody>
-<tr><td><b>Złom</b></td><td>blacha 5, rura 20, drut 3, pudełko gwoździ 10, drut kolczasty 10, zniszczone koło 30, butla gazowa 5-12, beczka 40, generator 40 (+20 elektroniki, +10 mechaniki); inne metalowe rzeczy (narzędzia, garnki) 5 za kg</td><td>każdy stół</td></tr>
-<tr><td><b>Mechanika</b></td><td>świeca 10, chłodnica 10 (+10 złomu), zestaw do czyszczenia broni 15, kit epoksydowy 5; pistolet 15 (+5 złomu), strzelba albo karabin 15 (+10 złomu), magazynek 2</td><td>rusznikarski, warsztat pojazdów (broń i magazynki tylko rusznikarski)</td></tr>
-<tr><td><b>Elektronika</b></td><td>krótkofalówka (radio ręczne) 20, radiostacja 50, GPS 30, noktowizor 40, zestaw naprawczy do elektroniki 20, lornetka 10, bateria 9V 2, akumulator 15 (+10 złomu)</td><td>rusznikarski, optyczny, warsztat pojazdów, budowlany</td></tr>
+<tr><td><b>Złom</b></td><td>blacha 5, rura 20, drut 3, pudełko gwoździ 10, drut kolczasty 10, zniszczone koło 30, butla gazowa 5-12, beczka 40, potrzask 40 (+10 mechaniki), generator 60 (+40 mechaniki, +20 elektroniki); stalowe zbroje i inne metalowe rzeczy (narzędzia, garnki) 5 za kg</td><td>każdy stół</td></tr>
+<tr><td><b>Mechanika</b></td><td>świeca 10, chłodnica 15 (+8 złomu), palnik 10 (+10 złomu), generator 40, zestaw do czyszczenia broni 15, zestaw naprawczy do opon 15, kit epoksydowy 5; pistolet 15 (+5 złomu), strzelba albo karabin 15 (+10 złomu), magazynek 2</td><td>rusznikarski, warsztat pojazdów (broń i magazynki tylko rusznikarski)</td></tr>
+<tr><td><b>Elektronika</b></td><td>krótkofalówka (radio ręczne) 20, radiostacja 50, GPS 30, noktowizor 40, zestaw naprawczy do elektroniki 20, lornetka 10, bateria 9V 2, akumulator 15 (+10 złomu)</td><td>rusznikarski, optyczny, budowlany</td></tr>
 <tr><td><b>Proch</b></td><td>raca (flara) 5, fajerwerki 10, granat 5, granat dymny 3; amunicja - ułamek punktu za nabój</td><td>rusznikarski</td></tr>
 <tr><td><b>Tkanina</b></td><td>wszystkie ubrania, plecaki i kamizelki 4 za kg; namiot 30-60 (+5-10 złomu), flaga 5, worek wodoszczelny 5; plandeka 5, szmata 1, lina 3, skóry 4-5, worek jutowy 4</td><td>krawiecki</td></tr>
 <tr><td><b>Drewno</b></td><td>deska 10, kłoda 40, drewno opałowe 5, patyk 1</td><td>budowlany</td></tr>
@@ -394,6 +394,7 @@
 <li>Na poziom 2 i 3 potrzebujesz <b>schematu stołu</b> (np. „stół Rusznikarski 2”, ma 1 użycie), punktów stołu, narzędzia i prądu.</li>
 <li>Ulepszenie jest pierwszą pozycją na liście przepisów: „&gt;&gt; Ulepszenie stołu do poziomu N”. Trwa 5 minut (na 2) albo 10 minut (na 3).</li>
 <li>Orientacyjnie to około 10 godzin gry jednego gracza na poziom 2 i 30 godzin na poziom 3. Team zbiera to odpowiednio szybciej.</li>
+<li>Warsztat pojazdów: na poziom 2 potrzeba 1290 złomu i 400 mechaniki, na poziom 3 - 5370 złomu i 790 mechaniki. Elektroniki warsztat nie zbiera.</li>
 </ul>
 <p>Dokładne koszty ulepszeń są w <a href="cennik.html">cenniku craftingu</a>.</p>
 </div>
@@ -409,11 +410,13 @@
 <li>Celuj we wrak auta i wybierz „Tnij wrak na złom” (20 s, 5% dużej butli).</li>
 <li>Części wypadają do ekwipunku albo pod nogi.</li>
 </ol>
+<p>Zużyty palnik naprawisz <b>kitem epoksydowym</b>, aż do stanu „jak nowy”. Zniszczonego już się nie da.</p>
 </div>
 <div>
 <ul>
 <li>Osobówka daje 1 losowanie: 3 blachy, rura, świeca zapłonowa albo chłodnica.</li>
-<li>Ciężarówki i autobusy - 2 losowania, maszyny górnicze i samolot - 3.</li>
+<li>Ciężarówki, autobusy, traktory, przyczepy, koparki i wraki wojskowe (BMP, BRDM, czołg) - 2 losowania, maszyny górnicze i samolot - 3.</li>
+<li>Tnie się każdy wrak pojazdu na mapie, także UAZ-y i Urale przy drogach.</li>
 <li>Ten sam wrak potniesz znowu po 2 godzinach.</li>
 </ul>
 </div>
