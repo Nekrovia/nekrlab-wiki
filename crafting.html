@@ -35,7 +35,7 @@
 </div>
 
 <nav class="spis" aria-label="Na tej stronie"><b>Na tej stronie</b>
-<a href="#obieg">Jak to działa</a><a href="#stoly">Stoły</a><a href="#zestaw">Zestaw i stawianie</a><a href="#zasilanie">Prąd i gaz</a><a href="#punkty">Punkty za rzeczy</a><a href="#schematy">Schematy</a><a href="#narzedzia">Narzędzia</a><a href="#praca">Praca przy stole</a><a href="#okno">Okno stołu</a><a href="#ulepszenia">Ulepszenia</a><a href="#wraki">Palnik i wraki</a>
+<a href="#obieg">Jak to działa</a><a href="#stoly">Stoły</a><a href="#zestaw">Zestaw i stawianie</a><a href="#zasilanie">Prąd i gaz</a><a href="#punkty">Punkty za rzeczy</a><a href="#schematy">Schematy</a><a href="#narzedzia">Narzędzia</a><a href="#praca">Praca przy stole</a><a href="#pojemnosc">Pojemność plecaków</a><a href="#okno">Okno stołu</a><a href="#ulepszenia">Ulepszenia</a><a href="#wraki">Palnik i wraki</a>
 </nav>
 
 <section class="karta" id="obieg">
@@ -232,18 +232,18 @@
 <h2>Punkty za rzeczy (oddawanie)</h2>
 <div class="tresc">
 <ol class="kroki">
-<li>Włóż rzeczy do <b>schowka stołu</b> - nie do namiotu ani skrzyni obok.</li>
+<li>Włóż rzeczy do <b>schowka stołu</b> - nie do namiotu ani skrzyni obok. Schowek jest duży: zmieści się nawet beczka.</li>
 <li>W oknie stołu kliknij <b>Oddaj na punkty</b>.</li>
 <li>Rzeczy znikają, a stół dostaje punkty. Komunikat pokazuje, ile czego przybyło.</li>
 </ol>
 <div class="tabela"><table>
 <thead><tr><th>Punkty</th><th>Przykłady (punkty za sztukę)</th><th>Które stoły</th></tr></thead>
 <tbody>
-<tr><td><b>Złom</b></td><td>blacha 5, rura 20, drut 3, pudełko gwoździ 10, drut kolczasty 10, zniszczone koło 30, butla gazowa 5-12; inne metalowe rzeczy (narzędzia, garnki) 5 za kg</td><td>każdy stół</td></tr>
+<tr><td><b>Złom</b></td><td>blacha 5, rura 20, drut 3, pudełko gwoździ 10, drut kolczasty 10, zniszczone koło 30, butla gazowa 5-12, beczka 40, generator 40 (+20 elektroniki, +10 mechaniki); inne metalowe rzeczy (narzędzia, garnki) 5 za kg</td><td>każdy stół</td></tr>
 <tr><td><b>Mechanika</b></td><td>świeca 10, chłodnica 10 (+10 złomu), zestaw do czyszczenia broni 15, kit epoksydowy 5; pistolet 15 (+5 złomu), strzelba albo karabin 15 (+10 złomu), magazynek 2</td><td>rusznikarski, warsztat pojazdów (broń i magazynki tylko rusznikarski)</td></tr>
 <tr><td><b>Elektronika</b></td><td>krótkofalówka (radio ręczne) 20, radiostacja 50, GPS 30, noktowizor 40, zestaw naprawczy do elektroniki 20, lornetka 10, bateria 9V 2, akumulator 15 (+10 złomu)</td><td>rusznikarski, optyczny, warsztat pojazdów, budowlany</td></tr>
 <tr><td><b>Proch</b></td><td>raca (flara) 5, fajerwerki 10, granat 5, granat dymny 3; amunicja - ułamek punktu za nabój</td><td>rusznikarski</td></tr>
-<tr><td><b>Tkanina</b></td><td>ubrania, plecaki, kamizelki 4 za kg; plandeka 5, szmata 1, lina 3, skóry 4-5, worek jutowy 4</td><td>krawiecki</td></tr>
+<tr><td><b>Tkanina</b></td><td>wszystkie ubrania, plecaki i kamizelki 4 za kg; namiot 30-60 (+5-10 złomu), flaga 5, worek wodoszczelny 5; plandeka 5, szmata 1, lina 3, skóry 4-5, worek jutowy 4</td><td>krawiecki</td></tr>
 <tr><td><b>Drewno</b></td><td>deska 10, kłoda 40, drewno opałowe 5, patyk 1</td><td>budowlany</td></tr>
 </tbody>
 </table></div>
@@ -321,7 +321,7 @@
 <li>Przerwanie w pierwszych 10 sekundach nic nie kosztuje. Później przepada <b>20% punktów stołu</b> z ceny tej rzeczy. Rzeczy ze stołu, schemat, gaz i prąd zostają.</li>
 <li>W oknie widać, co stół teraz robi i ile zostało.</li>
 <li>Stół robi jedną rzecz naraz.</li>
-<li>Plecaki, kurtki, spodnie i kamizelki ze stołu krawieckiego mają <b>więcej miejsca</b> niż zwykłe (np. plecak Alice 110 kratek, szturmowy 56, kurtka Gorka 40).</li>
+<li>Plecaki, kurtki, spodnie i kamizelki ze stołu krawieckiego mają <b>więcej miejsca</b> niż zwykłe - <a href="#pojemnosc">tabela pojemności</a>.</li>
 <li>Pracy, która nie skończy się przed restartem serwera, stół nie zacznie. Komunikat powie, ile zostało do restartu.</li>
 <li>Gotowa rzecz pojawia się na blacie. Pojazd stoi na ziemi obok stołu - potrzeba wolnego, równego miejsca do około 13 m.</li>
 </ul>
@@ -331,6 +331,45 @@
 <div class="uwaga"><p>Zabierz gotową rzecz z blatu od razu. Leży na stole i może ją wziąć każdy, kto stoi obok.</p></div>
 </div>
 </div>
+</div>
+</section>
+
+<section class="karta" id="pojemnosc">
+<h2>Pojemność plecaków i ubrań z craftu</h2>
+<div class="tresc">
+<p>Plecaki, kurtki, spodnie i kamizelki zrobione przy stole krawieckim mają więcej kratek niż takie same rzeczy w zwykłej grze. Największy jest plecak polowy z poziomu 3.</p>
+<!-- POJEMNOSC:START (generuje NekrLabCrafting\tools\generuj_pojemnosc.py) -->
+<div class="tabela"><table>
+<thead><tr><th>Rzecz ze stołu krawieckiego</th><th>Poziom stołu</th><th>Kratki</th><th>Zwykła (ze świata)</th><th>Koszt w punktach</th></tr></thead>
+<tbody>
+<tr><td><b>Plecak myśliwski</b></td><td>1</td><td><b>56</b> (8 x 7)</td><td>42</td><td>tkanina 65</td></tr>
+<tr><td><b>Kurtka myśliwska</b> (2 kolory)</td><td>1</td><td><b>30</b> (6 x 5)</td><td>24</td><td>tkanina 50</td></tr>
+<tr><td><b>Spodnie myśliwskie</b> (2 kolory)</td><td>1</td><td><b>25</b> (5 x 5)</td><td>20</td><td>tkanina 50</td></tr>
+<tr><td><b>Kamizelka myśliwska</b></td><td>1</td><td><b>20</b> (5 x 4)</td><td>16</td><td>tkanina 50</td></tr>
+<tr><td><b>Plecak wyprawowy</b> (2 kolory)</td><td>2</td><td><b>90</b> (10 x 9)</td><td>64</td><td>tkanina 140</td></tr>
+<tr><td><b>Plecak bojowy</b></td><td>2</td><td><b>81</b> (9 x 9)</td><td>56</td><td>tkanina 140</td></tr>
+<tr><td><b>Plecak górski</b> (4 kolory)</td><td>2</td><td><b>81</b> (9 x 9)</td><td>56</td><td>tkanina 140</td></tr>
+<tr><td><b>Plecak taktyczny</b> (2 kolory)</td><td>2</td><td><b>81</b> (9 x 9)</td><td>56</td><td>tkanina 140</td></tr>
+<tr><td><b>Plecak szturmowy</b> (3 kolory)</td><td>2</td><td><b>56</b> (8 x 7)</td><td>36</td><td>tkanina 140</td></tr>
+<tr><td><b>Kurtka bojowa</b></td><td>2</td><td><b>35</b> (7 x 5)</td><td>24</td><td>tkanina 110</td></tr>
+<tr><td><b>Kurtka kamuflująca</b></td><td>2</td><td><b>35</b> (7 x 5)</td><td>24</td><td>tkanina 110</td></tr>
+<tr><td><b>Kurtka munduru polowego</b></td><td>2</td><td><b>35</b> (7 x 5)</td><td>24</td><td>tkanina 110</td></tr>
+<tr><td><b>Kurtka polowa</b> (4 kolory)</td><td>2</td><td><b>35</b> (7 x 5)</td><td>24</td><td>tkanina 110</td></tr>
+<tr><td><b>Plecak użytkowy</b></td><td>2</td><td><b>35</b> (7 x 5)</td><td>24</td><td>tkanina 140</td></tr>
+<tr><td><b>Bojówki kamuflujące</b></td><td>2</td><td><b>30</b> (6 x 5)</td><td>20</td><td>tkanina 110</td></tr>
+<tr><td><b>Kamizelka polowa</b> (4 kolory)</td><td>2</td><td><b>30</b> (6 x 5)</td><td>20</td><td>tkanina 140</td></tr>
+<tr><td><b>Kamizelka taktyczna</b> (2 kolory)</td><td>2</td><td><b>30</b> (6 x 5)</td><td>20</td><td>tkanina 140</td></tr>
+<tr><td><b>Spodnie polowe</b></td><td>2</td><td><b>30</b> (6 x 5)</td><td>20</td><td>tkanina 110</td></tr>
+<tr><td><b>Kamizelka szturmowa</b></td><td>2</td><td><b>25</b> (5 x 5)</td><td>16</td><td>tkanina 140</td></tr>
+<tr><td><b>Spodnie bojowe</b></td><td>2</td><td><b>24</b> (6 x 4)</td><td>15</td><td>tkanina 110</td></tr>
+<tr><td><b>Sweter wojskowy</b></td><td>2</td><td><b>20</b> (5 x 4)</td><td>16</td><td>tkanina 110</td></tr>
+<tr><td><b>Plecak polowy</b> (3 kolory)</td><td>3</td><td><b>110</b> (10 x 11)</td><td>64</td><td>tkanina 360, złom 45</td></tr>
+<tr><td><b>Kurtka patrolowa</b> (4 kolory)</td><td>3</td><td><b>40</b> (8 x 5)</td><td>24</td><td>tkanina 250</td></tr>
+<tr><td><b>Spodnie patrolowe</b> (4 kolory)</td><td>3</td><td><b>35</b> (7 x 5)</td><td>20</td><td>tkanina 250</td></tr>
+<tr><td><b>Kieszenie</b></td><td>3</td><td><b>30</b> (6 x 5)</td><td>15</td><td>tkanina 170</td></tr>
+<tr><td><b>Kamizelka balistyczna</b> (2 kolory)</td><td>3</td><td><b>20</b> (5 x 4)</td><td>16</td><td>złom 380, tkanina 380</td></tr>
+</tbody></table></div>
+<!-- POJEMNOSC:KONIEC -->
 </div>
 </section>
 
