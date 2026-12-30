@@ -67,7 +67,7 @@
 <thead><tr><th>Postać</th><th>Rola</th><th>Co u niej załatwisz</th></tr></thead>
 <tbody>
 <tr><td><b>kpt. Wrona</b></td><td>Dowódca posterunku</td><td>Oczyszczanie terenu albo rozminowanie, ubezpieczenie terenu za dostawy, zapłata za zadania.</td></tr>
-<tr><td><b>szer. Nowak</b></td><td>Wartownik</td><td>Obrona punktu przed hordą, zapłata.</td></tr>
+<tr><td><b>szer. Nowak</b></td><td>Wartownik</td><td>Obrona punktu przed hordą albo naprawa łączności na wieżach, zapłata.</td></tr>
 <tr><td><b>kpr. Lis</b></td><td>Łącznościowiec</td><td>Konwój ciężarówki (tylko w dni PvP), oddanie ciężarówki, zapłata.</td></tr>
 <tr><td><b>st. sierż. Bąk</b></td><td>Kwatermistrz</td><td>Paczki zaopatrzenia za PD.</td></tr>
 <tr><td><b>por. Zielińska</b></td><td>Medyk</td><td>Leczenie za PD.</td></tr>
@@ -99,7 +99,7 @@
 <li><b>Zbierz drużynę przy postaci.</b> Drużyna to członkowie Twojego teamu, którzy stoją do 10 m od Ciebie, gdy bierzesz zadanie.</li>
 <li><b>Wybierz zadanie i poziom</b> - od 1 do najwyższego, jaki team odblokował. Niższe poziomy są zawsze dostępne.</li>
 <li><b>Sprawdź miejsce.</b> Jest losowane, inne niż przy poprzednim zadaniu. W <b>M &gt; Zadania</b> kliknij „Zaznacz na mapie i kompasie”.</li>
-<li><b>Ruszaj.</b> Oczyszczanie i rozminowanie startują, gdy ktoś z drużyny podejdzie na 50 m. Obrona - gdy ktoś stanie w strefie punktu.</li>
+<li><b>Ruszaj.</b> Oczyszczanie i rozminowanie startują, gdy ktoś z drużyny podejdzie na 50 m. Obrona - gdy ktoś stanie w strefie punktu. Naprawa łączności - gdy ktoś podejdzie na 150 m do skrzynki.</li>
 <li><b>Wróć po zapłatę.</b> Każdy odbiera swoją skrzynię sam u Wrony, Nowaka albo Lisa („Przyszedłem po zapłatę”).</li>
 </ol>
 </div>
@@ -111,7 +111,7 @@
 <li>Porzucenie zadania: przez 30 minut team nie dostanie nowego. Następne zadanie tego samego rodzaju trafia w to samo miejsce, jeśli jest wolne.</li>
 <li><b>Najpierw zapłata.</b> Kto ma nieodebraną skrzynię, nie weźmie nowego zadania i nie dołączy do innego, dopóki jej nie odbierze.</li>
 <li>Skrzynia czeka na Ciebie bez limitu czasu, także po restarcie.</li>
-<li>Zadanie jest przypisane do Ciebie, nie do postaci: po śmierci albo wylogowaniu dalej w nim jesteś. Wyjątek to obrona punktu, gdzie liczy się bycie w strefie (niżej).</li>
+<li>Zadanie jest przypisane do Ciebie, nie do postaci: po śmierci albo wylogowaniu dalej w nim jesteś. Wyjątek to obrona punktu i naprawa łączności, gdzie liczy się bycie w strefie (niżej).</li>
 </ul>
 <div class="dlaczego"><p>Jedno zadanie naraz i najpierw zapłata to porządek: nikt nie zbiera kilku zadań jednocześnie, a nagroda i tak na Ciebie czeka, więc odebranie jej nic nie kosztuje.</p></div>
 </div>
@@ -163,6 +163,27 @@
 <li>Kto jest poza strefą (albo martwy, rozłączony) dłużej niż 15 s, odpada bez nagrody.</li>
 <li>Gdy w strefie nikogo nie ma przez 15 s, zadanie przepada.</li>
 <li>Nagroda: <b>PD ×1,5</b> i skrzynia <b>×1,3</b> względem oczyszczania.</li>
+</ul>
+</div>
+<div class="pudlo">
+<h3>Naprawa łączności</h3>
+<p><small>szer. Nowak · każdy dzień</small></p>
+<ul>
+<li>Nowak czasem zamiast obrony daje naprawę łączności. Wynik jego wyboru trzyma się 15 minut - ponowna rozmowa go nie zmieni.</li>
+<li>Skrzynki łączności stoją na wieżach w kilku rejonach. Naprawiacie je po kolei: <b>2 / 2 / 3 / 4 / 5</b> skrzynek na poziomach 1-5. Mapa pokazuje zawsze tę, którą teraz trzeba naprawić.</li>
+<li>Zadanie rusza, gdy ktoś z drużyny podejdzie na 150 m do skrzynki. Kto z teamu przyjdzie później, już nie dołącza.</li>
+<li>Naprawiasz <b>śrubokrętem</b> w rękach (<kbd>F</kbd> przy skrzynce), w trzech krokach:
+<ol>
+<li><b>Przewody.</b> Odkręcasz pokrywę i łączysz przewody z zaciskami według schematu (za każdym razem innego): <b>4 / 4 / 5 / 6 / 7</b> przewodów, na każdy <b>7 / 6 / 5 / 4,5 / 4 s</b>. Od poziomu 3 przewody mają paski, w mylących parach (biały z czerwonym paskiem i czerwony z białym).</li>
+<li><b>Strojenie.</b> Trzymasz wskaźnik radia w polu sygnału, aż nadawanie dojdzie do końca (8 s). Pole ucieka, a z poziomem jest węższe i szybsze. Od poziomu 3 pola nie widać - szukasz go po sile sygnału. <kbd>Shift</kbd> zwalnia wskaźnik.</li>
+<li><b>Kod.</b> Jednostka podaje kod: <b>3 / 3 / 4 / 5 / 6</b> cyfr. Widać go 3 s, potem masz 12 s na wpisanie.</li>
+</ol></li>
+<li>Pomyłka kopie prądem: zły zacisk, koniec czasu, sygnał dłużej niż 4 s poza polem, zły kod. Iskra zabiera zdrowie zależnie od poziomu i może zwalić z nóg, ale nie zabije.</li>
+<li>Zamknięcie okna w trakcie (<kbd>Esc</kbd>) kopie prądem, a skrzynkę zaczynasz od nowa. Odejście dalej niż 3 m albo schowanie śrubokręta też przerywa naprawę.</li>
+<li>Robota hałasuje. Zarażeni przychodzą falami: od razu na starcie, potem co <b>5 minut</b> i zaraz po każdej naprawionej skrzynce. Pierwsza fala to <b>10 / 10 / 12 / 14 / 16</b> zarażonych na poziomach 1-5, każda następna o <b>2 / 2 / 2 / 3 / 3</b> więcej. Naraz żyje najwyżej 30. Licznik zadania pokazuje falę i czas do następnej.</li>
+<li>Po ostatniej skrzynce fal już nie ma: wybijcie wszystkich zarażonych, którzy zostali. Od poziomu 3 na koniec przychodzi <b>wielki zarażony</b> (na poziomie 5 dwóch). Dopiero wtedy zadanie jest wykonane.</li>
+<li>Strefa zadania to krąg na mapie. Kto jest poza nią (albo martwy) dłużej niż 15 s, odpada bez nagrody. Rozłączony ma 2 minuty na powrót. Gdy w strefie nikogo nie ma przez 15 s, zadanie przepada.</li>
+<li>Nagroda: <b>PD ×1,4</b> i skrzynia <b>×1,3</b> względem oczyszczania.</li>
 </ul>
 </div>
 <div class="pudlo">
@@ -219,6 +240,7 @@
 <tbody>
 <tr><td>Oczyszczanie terenu</td><td class="num">60</td><td class="num">90</td><td class="num">135</td><td class="num">195</td><td class="num">270</td></tr>
 <tr><td>Rozminowanie (×1,2)</td><td class="num">72</td><td class="num">108</td><td class="num">162</td><td class="num">234</td><td class="num">324</td></tr>
+<tr><td>Naprawa łączności (×1,4)</td><td class="num">84</td><td class="num">126</td><td class="num">189</td><td class="num">273</td><td class="num">378</td></tr>
 <tr><td>Obrona punktu (×1,5)</td><td class="num">90</td><td class="num">135</td><td class="num">203</td><td class="num">293</td><td class="num">405</td></tr>
 <tr><td>Konwój (×2,5, dni PvP)</td><td class="num">150</td><td class="num">225</td><td class="num">338</td><td class="num">488</td><td class="num">675</td></tr>
 </tbody>
