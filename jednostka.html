@@ -66,7 +66,7 @@
 <div class="tabela"><table>
 <thead><tr><th>Postać</th><th>Rola</th><th>Co u niej załatwisz</th></tr></thead>
 <tbody>
-<tr><td><b>kpt. Wrona</b></td><td>Dowódca posterunku</td><td>Oczyszczanie terenu, ubezpieczenie terenu za dostawy, zapłata za zadania.</td></tr>
+<tr><td><b>kpt. Wrona</b></td><td>Dowódca posterunku</td><td>Oczyszczanie terenu albo rozminowanie, ubezpieczenie terenu za dostawy, zapłata za zadania.</td></tr>
 <tr><td><b>szer. Nowak</b></td><td>Wartownik</td><td>Obrona punktu przed hordą, zapłata.</td></tr>
 <tr><td><b>kpr. Lis</b></td><td>Łącznościowiec</td><td>Konwój ciężarówki (tylko w dni PvP), oddanie ciężarówki, zapłata.</td></tr>
 <tr><td><b>st. sierż. Bąk</b></td><td>Kwatermistrz</td><td>Paczki zaopatrzenia za PD.</td></tr>
@@ -99,7 +99,7 @@
 <li><b>Zbierz drużynę przy postaci.</b> Drużyna to członkowie Twojego teamu, którzy stoją do 10 m od Ciebie, gdy bierzesz zadanie.</li>
 <li><b>Wybierz zadanie i poziom</b> - od 1 do najwyższego, jaki team odblokował. Niższe poziomy są zawsze dostępne.</li>
 <li><b>Sprawdź miejsce.</b> Jest losowane, inne niż przy poprzednim zadaniu. W <b>M &gt; Zadania</b> kliknij „Zaznacz na mapie i kompasie”.</li>
-<li><b>Ruszaj.</b> Oczyszczanie startuje, gdy ktoś z drużyny podejdzie na 50 m. Obrona - gdy ktoś stanie w strefie punktu.</li>
+<li><b>Ruszaj.</b> Oczyszczanie i rozminowanie startują, gdy ktoś z drużyny podejdzie na 50 m. Obrona - gdy ktoś stanie w strefie punktu.</li>
 <li><b>Wróć po zapłatę.</b> Każdy odbiera swoją skrzynię sam u Wrony, Nowaka albo Lisa („Przyszedłem po zapłatę”).</li>
 </ol>
 </div>
@@ -135,6 +135,21 @@
 <li>Zarażeni rosną z poziomem: od poziomu 2 część nosi czołówki, od poziomu 3 trafiają się <b>wybuchający</b> w czerwonych kaskach (podbiega i wybucha - zdejmij go z daleka). Na poziomach 4-5 w grupie jest <b>wielki zarażony</b>.</li>
 <li>Ciała zarażonych z zadań znikają po 5 s.</li>
 <li>Zadania mają sygnały dźwiękowe: róg na start, tykanie i syrena przed falą obrony, fanfara po wykonaniu.</li>
+</ul>
+</div>
+<div class="pudlo">
+<h3>Rozminowanie</h3>
+<p><small>kpt. Wrona · każdy dzień</small></p>
+<ul>
+<li>Wrona czasem zamiast oczyszczania daje rozminowanie. Wynik jego wyboru trzyma się 15 minut - ponowna rozmowa go nie zmieni.</li>
+<li>Na mapie widzisz przybliżony obszar pola. Miny pojawiają się na ziemi (nie w budynkach ani w wodzie), gdy drużyna dojdzie na miejsce.</li>
+<li>Min jest <b>5 / 6 / 8 / 10 / 12</b> na poziomach 1-5 dla jednej osoby, <b>+30%</b> za każdą kolejną osobę w drużynie.</li>
+<li>Rozbrajasz w kucki, z narzędziem w rękach: <b>kombinerki</b> albo <b>wytrych</b> (najwięcej czasu), <b>śrubokręt</b>, nóż bojowy lub myśliwski, a na końcu nóż kuchenny.</li>
+<li>Wpisujesz pokazaną kolejność klawiszami <kbd>1</kbd>-<kbd>4</kbd>: <b>4 / 5 / 6 / 7 / 8</b> klawiszy na poziomach 1-5. Pomyłka albo koniec czasu na klawisz to błąd - <b>trzy błędy i mina wybucha</b>.</li>
+<li>Wyjście w trakcie rozbrajania to wybuch: <kbd>Esc</kbd>, odejście od miny, schowanie narzędzia albo rozłączenie. Nadepnięta mina też wybucha.</li>
+<li>Każda mina (rozbrojona albo wybuchła) ściąga zarażonych: <b>2 / 3 / 3 / 4 / 5</b> na poziomach 1-5.</li>
+<li>Miny pola reagują tylko na drużynę zadania. Kto z teamu przyjdzie później, dołącza jak przy oczyszczaniu - a min przybywa.</li>
+<li>Nagroda: <b>PD ×1,2</b> i skrzynia <b>×1,15</b> względem oczyszczania.</li>
 </ul>
 </div>
 <div class="pudlo">
@@ -203,6 +218,7 @@
 <thead><tr><th>Zadanie</th><th class="num">Poz. 1</th><th class="num">Poz. 2</th><th class="num">Poz. 3</th><th class="num">Poz. 4</th><th class="num">Poz. 5</th></tr></thead>
 <tbody>
 <tr><td>Oczyszczanie terenu</td><td class="num">60</td><td class="num">90</td><td class="num">135</td><td class="num">195</td><td class="num">270</td></tr>
+<tr><td>Rozminowanie (×1,2)</td><td class="num">72</td><td class="num">108</td><td class="num">162</td><td class="num">234</td><td class="num">324</td></tr>
 <tr><td>Obrona punktu (×1,5)</td><td class="num">90</td><td class="num">135</td><td class="num">203</td><td class="num">293</td><td class="num">405</td></tr>
 <tr><td>Konwój (×2,5, dni PvP)</td><td class="num">150</td><td class="num">225</td><td class="num">338</td><td class="num">488</td><td class="num">675</td></tr>
 </tbody>
