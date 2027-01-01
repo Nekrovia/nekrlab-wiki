@@ -35,7 +35,7 @@
 </div>
 
 <nav class="spis" aria-label="Na tej stronie"><b>Na tej stronie</b>
-<a href="#obieg">Jak to działa</a><a href="#stoly">Stoły</a><a href="#zestaw">Zestaw i stawianie</a><a href="#zasilanie">Prąd i gaz</a><a href="#punkty">Punkty za rzeczy</a><a href="#schematy">Schematy</a><a href="#narzedzia">Narzędzia</a><a href="#praca">Praca przy stole</a><a href="#pojemnosc">Pojemność plecaków</a><a href="#okno">Okno stołu</a><a href="#ulepszenia">Ulepszenia</a><a href="#wraki">Palnik i wraki</a>
+<a href="#obieg">Jak to działa</a><a href="#stoly">Stoły</a><a href="#zestaw">Zestaw i stawianie</a><a href="#zasilanie">Prąd i gaz</a><a href="#punkty">Punkty za rzeczy</a><a href="#schematy">Schematy</a><a href="#narzedzia">Narzędzia</a><a href="#praca">Praca przy stole</a><a href="#pojemnosc">Pojemność plecaków</a><a href="#okno">Okno stołu</a><a href="#ulepszenia">Ulepszenia</a><a href="#wraki">Palnik i wraki</a><a href="#drony">Drony</a>
 </nav>
 
 <section class="karta" id="obieg">
@@ -156,7 +156,7 @@
 <tr><td><b>Optyczny</b></td><td>zestaw naprawczy do elektroniki</td><td>złom, elektronika</td><td>kolimatory, latarki na broń, lunety, dalmierz, noktowizja</td></tr>
 <tr><td><b>Krawiecki</b></td><td>zestaw krawiecki</td><td>tkanina, złom</td><td>odzież myśliwska, mundury, kamizelki, plecaki, hełmy, kamuflaż</td></tr>
 <tr><td><b>Warsztat pojazdów</b></td><td>zestaw naprawczy do opon</td><td>złom, mechanika</td><td>motocykl (z kołami i owiewkami), auta, ponton, Humvee, ciężarówka, koła, drzwi, maski, chłodnica, świece</td></tr>
-<tr><td><b>Budowlany</b></td><td>zwinięty kabel (przedłużacz)</td><td>drewno, złom, elektronika</td><td>domki, schowki, kłódki, meble, AGD, elektryka domków</td></tr>
+<tr><td><b>Budowlany</b></td><td>zwinięty kabel (przedłużacz)</td><td>drewno, złom, elektronika</td><td>domki, schowki, kłódki, meble, AGD, elektryka domków, drony i piloty</td></tr>
 </tbody>
 </table></div>
 <h3>Co robią stoły na poziomach 1 / 2 / 3</h3>
@@ -276,7 +276,7 @@
 <div>
 <ul>
 <li>Schematy są <b>w skrzyniach za zadania</b> Jednostki - w każdej skrzyni co najmniej jeden - oraz czasem w skrzyni za czas gry (M &gt; Nagrody). Nie leżą w świecie i nie ma ich w paczkach Bąka.</li>
-<li>Każdy przepis stołów rusznikarskiego, optycznego, krawieckiego i warsztatu wymaga swojego schematu w stole. Stół budowlany działa bez schematów.</li>
+<li>Każdy przepis stołów rusznikarskiego, optycznego, krawieckiego i warsztatu wymaga swojego schematu w stole. Stół budowlany działa bez schematów, poza dronami i pilotami (<a href="#drony">Drony</a>).</li>
 <li>Schemat wkładasz w gniazdo stołu (wisi w klipsach pod półką). Na pasku stanu okna widać, który schemat jest w stole i ile ma użyć.</li>
 <li>Schemat ma <b>liczbę użyć</b>. Zwykle przepis zabiera 1 użycie, karoseria pojazdu 5, a magazynki i części do broni ze schematu tej broni nie zabierają nic. Pusty schemat znika. Takie same schematy możesz połączyć w jeden, użycia się sumują. Lista wszystkich: <a href="schematy.html">Schematy</a>.</li>
 <li>Opis schematu w ekwipunku mówi, co z niego zrobisz i na jakim poziomie stołu.</li>
@@ -430,9 +430,49 @@
 <div class="wskazowka"><p>Wraki to dobre źródło blach na zestawy stołów i złomu na pierwsze przepisy.</p></div>
 </div>
 </section>
+<section class="karta" id="drony">
+<h2>Drony</h2>
+<div class="tresc">
+<p>Drona i pilota robisz na <b>stole budowlanym</b>. Każdy przepis wymaga <b>schematu z zadań</b> Jednostki w gnieździe stołu i <b>poziomu terenu</b> bazy teamu. Koszt w punktach stołu (złom i elektronika): <a href="cennik.html">cennik</a>.</p>
+<div class="tabela"><table>
+<thead><tr><th>Rzecz</th><th>Poziom terenu</th><th>Schemat z zadań poziomu</th><th>Co potrafi</th></tr></thead>
+<tbody>
+<tr><td><b>Pilot drona</b></td><td>2</td><td>2-3</td><td>steruje każdym dronem</td></tr>
+<tr><td><b>Dron 2</b></td><td>2</td><td>2-3</td><td>kamera, do 140 m od pilota, 1 bateria 9V, ok. 5 min lotu</td></tr>
+<tr><td><b>Dron 3</b></td><td>3</td><td>3-4</td><td>noktowizja i termowizja, do 300 m, 2 baterie 9V, ok. 8 min</td></tr>
+<tr><td><b>Dron 4</b></td><td>4</td><td>4-5</td><td>jak dron 3 i miejsce na ładunek C4, do 300 m, ok. 8 min</td></tr>
+<tr><td><b>Dron 5</b></td><td>5</td><td>5</td><td>czujnik flagi terenu, do 130 m, 2 baterie 9V, ok. 10 min</td></tr>
+<tr><td><b>Pilot do hakowania</b></td><td>5</td><td>5</td><td>pilot z klawiaturą: z dronem 5 odczyta flagę terenu</td></tr>
+</tbody>
+</table></div>
+<h3>Lot</h3>
+<ol class="kroki">
+<li>Włóż baterie 9V do drona i postaw go na ziemi.</li>
+<li>Weź pilota do rąk, spójrz na drona i wybierz „Lataj tym dronem”. Potem „Lataj dronem” łączy z ostatnim dronem w zasięgu.</li>
+<li>Sterowanie: W / S / A / D i mysz, Spacja w górę, C w dół, Shift szybciej, F - ląduj i koniec lotu. Na dronach 3-5 klawisz N zmienia widok: dzienny, noktowizja, termowizja.</li>
+</ol>
+<ul>
+<li>W czasie lotu postać klęczy z pilotem w rękach i się nie rusza, więc ktoś powinien jej pilnować.</li>
+<li>Dron spada, gdy pilot oberwie, gdy dron odleci za daleko albo gdy skończą się baterie.</li>
+<li>Drona przypniesz do plecaka w miejsce narzędzia (tam, gdzie saperkę albo łom), a pilota w miejsce radia (na plecaku pilot sam się składa). Do lotu dron musi leżeć na ziemi.</li>
+</ul>
+<h3>Ładunek (dron 4)</h3>
+<ul>
+<li>Włóż C4 do drona. Lewy przycisk myszy przytrzymany 1 s odpala ładunek w miejscu drona, a dron przepada.</li>
+<li>Działa tylko w PvP: pilot musi grać w PvP, a dron nie może być nad strefą PvE. Przy arenach ustawek ładunek nie wybuchnie.</li>
+<li>Wybuch działa jak zwykłe C4, więc bazy chroni to samo co zawsze.</li>
+</ul>
+<h3>Hakowanie flagi (dron 5 i pilot do hakowania)</h3>
+<ul>
+<li>Podleć dronem do masztu flagi (do 20 m) i wciśnij H.</li>
+<li>Są 3 rundy. Kod pojawia się na chwilę, a Ty wpisujesz go z pamięci klawiszami 1-9. Trzecia pomyłka blokuje hakowanie na minutę.</li>
+<li>Po udanym hakowaniu zobaczysz, czyja to baza, jaki ma poziom terenu i czy jest ubezpieczona.</li>
+</ul>
+</div>
+</section>
 </main>
 <footer class="stan">
-<div class="stan-in"><span>Crafting na stołach</span><span>Pełny cennik craftingu: <a href="cennik.html">strona cennika (online)</a></span><span>NekrLab · Livonia · stan na 25.12.2026</span></div>
+<div class="stan-in"><span>Crafting na stołach</span><span>Pełny cennik craftingu: <a href="cennik.html">strona cennika (online)</a></span><span>NekrLab · Livonia · stan na 1.01.2027</span></div>
 </footer>
 </body>
 </html>
